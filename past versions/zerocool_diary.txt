@@ -1,0 +1,1963 @@
+[2025-10-12 09:38:39] Starting test run from (4, 3)
+[2025-10-12 09:38:39] Moved down to (4, 4)
+[2025-10-12 09:38:39] Goal reached in 1 steps! Path: [(4, 3), (4, 4)]
+[2025-10-12 09:38:40] Starting test run from (4, 0)
+[2025-10-12 09:38:40] Moved down to (4, 1)
+[2025-10-12 09:38:40] Moved down to (4, 2)
+[2025-10-12 09:38:40] Moved down to (4, 3)
+[2025-10-12 09:38:40] Moved down to (4, 4)
+[2025-10-12 09:38:40] Goal reached in 4 steps! Path: [(4, 0), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:38:41] Starting test run from (4, 2)
+[2025-10-12 09:38:41] Moved down to (4, 3)
+[2025-10-12 09:38:42] Moved down to (4, 4)
+[2025-10-12 09:38:42] Goal reached in 2 steps! Path: [(4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:38:43] Starting test run from (0, 0)
+[2025-10-12 09:38:43] Moved right to (1, 0)
+[2025-10-12 09:38:43] Moved right to (2, 0)
+[2025-10-12 09:38:43] Moved down to (2, 1)
+[2025-10-12 09:38:43] Moved right to (3, 1)
+[2025-10-12 09:38:43] Moved right to (4, 1)
+[2025-10-12 09:38:43] Moved down to (4, 2)
+[2025-10-12 09:38:43] Moved down to (4, 3)
+[2025-10-12 09:38:43] Moved down to (4, 4)
+[2025-10-12 09:38:43] Goal reached in 8 steps! Path: [(0, 0), (1, 0), (2, 0), (2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:38:44] Starting test run from (3, 2)
+[2025-10-12 09:38:44] Moved right to (4, 2)
+[2025-10-12 09:38:45] Moved down to (4, 3)
+[2025-10-12 09:38:45] Moved down to (4, 4)
+[2025-10-12 09:38:45] Goal reached in 3 steps! Path: [(3, 2), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:38:46] Starting test run from (2, 0)
+[2025-10-12 09:38:46] Moved down to (2, 1)
+[2025-10-12 09:38:46] Moved right to (3, 1)
+[2025-10-12 09:38:46] Moved right to (4, 1)
+[2025-10-12 09:38:46] Moved down to (4, 2)
+[2025-10-12 09:38:46] Moved down to (4, 3)
+[2025-10-12 09:38:46] Moved down to (4, 4)
+[2025-10-12 09:38:46] Goal reached in 6 steps! Path: [(2, 0), (2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:38:47] Starting test run from (2, 0)
+[2025-10-12 09:38:47] Moved down to (2, 1)
+[2025-10-12 09:38:47] Moved right to (3, 1)
+[2025-10-12 09:38:48] Moved right to (4, 1)
+[2025-10-12 09:38:48] Moved down to (4, 2)
+[2025-10-12 09:38:48] Moved down to (4, 3)
+[2025-10-12 09:38:48] Moved down to (4, 4)
+[2025-10-12 09:38:48] Goal reached in 6 steps! Path: [(2, 0), (2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:38:49] Starting test run from (0, 4)
+[2025-10-12 09:38:49] Moved right to (1, 4)
+[2025-10-12 09:38:49] Moved right to (2, 4)
+[2025-10-12 09:38:49] Moved right to (3, 4)
+[2025-10-12 09:38:49] Moved right to (4, 4)
+[2025-10-12 09:38:49] Goal reached in 4 steps! Path: [(0, 4), (1, 4), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:38:50] Starting test run from (4, 0)
+[2025-10-12 09:38:50] Moved down to (4, 1)
+[2025-10-12 09:38:50] Moved down to (4, 2)
+[2025-10-12 09:38:51] Moved down to (4, 3)
+[2025-10-12 09:38:51] Moved down to (4, 4)
+[2025-10-12 09:38:51] Goal reached in 4 steps! Path: [(4, 0), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:38:52] Starting test run from (2, 1)
+[2025-10-12 09:38:52] Moved right to (3, 1)
+[2025-10-12 09:38:52] Moved right to (4, 1)
+[2025-10-12 09:38:52] Moved down to (4, 2)
+[2025-10-12 09:38:52] Moved down to (4, 3)
+[2025-10-12 09:38:52] Moved down to (4, 4)
+[2025-10-12 09:38:52] Goal reached in 5 steps! Path: [(2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:38:53] Starting test run from (4, 2)
+[2025-10-12 09:38:53] Moved down to (4, 3)
+[2025-10-12 09:38:53] Moved down to (4, 4)
+[2025-10-12 09:38:54] Goal reached in 2 steps! Path: [(4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:38:55] Starting test run from (1, 4)
+[2025-10-12 09:38:55] Moved right to (2, 4)
+[2025-10-12 09:38:55] Moved right to (3, 4)
+[2025-10-12 09:38:55] Moved right to (4, 4)
+[2025-10-12 09:38:55] Goal reached in 3 steps! Path: [(1, 4), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:38:56] Starting test run from (2, 1)
+[2025-10-12 09:38:56] Moved right to (3, 1)
+[2025-10-12 09:38:56] Moved right to (4, 1)
+[2025-10-12 09:38:56] Moved down to (4, 2)
+[2025-10-12 09:38:56] Moved down to (4, 3)
+[2025-10-12 09:38:56] Moved down to (4, 4)
+[2025-10-12 09:38:56] Goal reached in 5 steps! Path: [(2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:38:57] Starting test run from (0, 0)
+[2025-10-12 09:38:57] Moved right to (1, 0)
+[2025-10-12 09:38:57] Moved right to (2, 0)
+[2025-10-12 09:38:58] Moved down to (2, 1)
+[2025-10-12 09:38:58] Moved right to (3, 1)
+[2025-10-12 09:38:58] Moved right to (4, 1)
+[2025-10-12 09:38:58] Moved down to (4, 2)
+[2025-10-12 09:38:58] Moved down to (4, 3)
+[2025-10-12 09:38:58] Moved down to (4, 4)
+[2025-10-12 09:38:58] Goal reached in 8 steps! Path: [(0, 0), (1, 0), (2, 0), (2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:38:59] Starting test run from (1, 3)
+[2025-10-12 09:38:59] Moved right to (2, 3)
+[2025-10-12 09:38:59] Moved down to (2, 4)
+[2025-10-12 09:38:59] Moved right to (3, 4)
+[2025-10-12 09:38:59] Moved right to (4, 4)
+[2025-10-12 09:39:00] Goal reached in 4 steps! Path: [(1, 3), (2, 3), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:39:01] Starting test run from (3, 0)
+[2025-10-12 09:39:01] Moved right to (4, 0)
+[2025-10-12 09:39:01] Moved down to (4, 1)
+[2025-10-12 09:39:01] Moved down to (4, 2)
+[2025-10-12 09:39:01] Moved down to (4, 3)
+[2025-10-12 09:39:01] Moved down to (4, 4)
+[2025-10-12 09:39:01] Goal reached in 5 steps! Path: [(3, 0), (4, 0), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:02] Starting test run from (2, 1)
+[2025-10-12 09:39:02] Moved right to (3, 1)
+[2025-10-12 09:39:02] Moved right to (4, 1)
+[2025-10-12 09:39:02] Moved down to (4, 2)
+[2025-10-12 09:39:02] Moved down to (4, 3)
+[2025-10-12 09:39:02] Moved down to (4, 4)
+[2025-10-12 09:39:03] Goal reached in 5 steps! Path: [(2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:04] Starting test run from (1, 4)
+[2025-10-12 09:39:04] Moved right to (2, 4)
+[2025-10-12 09:39:04] Moved right to (3, 4)
+[2025-10-12 09:39:04] Moved right to (4, 4)
+[2025-10-12 09:39:04] Goal reached in 3 steps! Path: [(1, 4), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:39:05] Starting test run from (3, 1)
+[2025-10-12 09:39:05] Moved right to (4, 1)
+[2025-10-12 09:39:05] Moved down to (4, 2)
+[2025-10-12 09:39:05] Moved down to (4, 3)
+[2025-10-12 09:39:05] Moved down to (4, 4)
+[2025-10-12 09:39:05] Goal reached in 4 steps! Path: [(3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:06] Starting test run from (1, 3)
+[2025-10-12 09:39:06] Moved right to (2, 3)
+[2025-10-12 09:39:06] Moved down to (2, 4)
+[2025-10-12 09:39:07] Moved right to (3, 4)
+[2025-10-12 09:39:07] Moved right to (4, 4)
+[2025-10-12 09:39:07] Goal reached in 4 steps! Path: [(1, 3), (2, 3), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:39:08] Starting test run from (4, 0)
+[2025-10-12 09:39:08] Moved down to (4, 1)
+[2025-10-12 09:39:08] Moved down to (4, 2)
+[2025-10-12 09:39:08] Moved down to (4, 3)
+[2025-10-12 09:39:08] Moved down to (4, 4)
+[2025-10-12 09:39:08] Goal reached in 4 steps! Path: [(4, 0), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:09] Starting test run from (0, 4)
+[2025-10-12 09:39:09] Moved right to (1, 4)
+[2025-10-12 09:39:09] Moved right to (2, 4)
+[2025-10-12 09:39:09] Moved right to (3, 4)
+[2025-10-12 09:39:09] Moved right to (4, 4)
+[2025-10-12 09:39:10] Goal reached in 4 steps! Path: [(0, 4), (1, 4), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:39:11] Starting test run from (2, 1)
+[2025-10-12 09:39:11] Moved right to (3, 1)
+[2025-10-12 09:39:11] Moved right to (4, 1)
+[2025-10-12 09:39:11] Moved down to (4, 2)
+[2025-10-12 09:39:11] Moved down to (4, 3)
+[2025-10-12 09:39:11] Moved down to (4, 4)
+[2025-10-12 09:39:11] Goal reached in 5 steps! Path: [(2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:12] Starting test run from (1, 3)
+[2025-10-12 09:39:12] Moved right to (2, 3)
+[2025-10-12 09:39:12] Moved down to (2, 4)
+[2025-10-12 09:39:12] Moved right to (3, 4)
+[2025-10-12 09:39:12] Moved right to (4, 4)
+[2025-10-12 09:39:12] Goal reached in 4 steps! Path: [(1, 3), (2, 3), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:39:13] Starting test run from (3, 0)
+[2025-10-12 09:39:13] Moved right to (4, 0)
+[2025-10-12 09:39:14] Moved down to (4, 1)
+[2025-10-12 09:39:14] Moved down to (4, 2)
+[2025-10-12 09:39:14] Moved down to (4, 3)
+[2025-10-12 09:39:14] Moved down to (4, 4)
+[2025-10-12 09:39:14] Goal reached in 5 steps! Path: [(3, 0), (4, 0), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:15] Starting test run from (0, 2)
+[2025-10-12 09:39:15] Moved down to (0, 3)
+[2025-10-12 09:39:15] Moved right to (1, 3)
+[2025-10-12 09:39:15] Moved right to (2, 3)
+[2025-10-12 09:39:15] Moved down to (2, 4)
+[2025-10-12 09:39:15] Moved right to (3, 4)
+[2025-10-12 09:39:16] Moved right to (4, 4)
+[2025-10-12 09:39:16] Goal reached in 6 steps! Path: [(0, 2), (0, 3), (1, 3), (2, 3), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:39:17] Starting test run from (4, 4)
+[2025-10-12 09:39:17] Goal reached in 0 steps! Path: [(4, 4)]
+[2025-10-12 09:39:18] Starting test run from (4, 0)
+[2025-10-12 09:39:18] Moved down to (4, 1)
+[2025-10-12 09:39:18] Moved down to (4, 2)
+[2025-10-12 09:39:18] Moved down to (4, 3)
+[2025-10-12 09:39:18] Moved down to (4, 4)
+[2025-10-12 09:39:18] Goal reached in 4 steps! Path: [(4, 0), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:19] Starting test run from (3, 4)
+[2025-10-12 09:39:19] Moved right to (4, 4)
+[2025-10-12 09:39:19] Goal reached in 1 steps! Path: [(3, 4), (4, 4)]
+[2025-10-12 09:39:20] Starting test run from (2, 2)
+[2025-10-12 09:39:20] Moved right to (3, 2)
+[2025-10-12 09:39:20] Moved right to (4, 2)
+[2025-10-12 09:39:20] Moved down to (4, 3)
+[2025-10-12 09:39:20] Moved down to (4, 4)
+[2025-10-12 09:39:21] Goal reached in 4 steps! Path: [(2, 2), (3, 2), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:22] Starting test run from (1, 4)
+[2025-10-12 09:39:22] Moved right to (2, 4)
+[2025-10-12 09:39:22] Moved right to (3, 4)
+[2025-10-12 09:39:22] Moved right to (4, 4)
+[2025-10-12 09:39:22] Goal reached in 3 steps! Path: [(1, 4), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:39:23] Starting test run from (0, 2)
+[2025-10-12 09:39:23] Moved down to (0, 3)
+[2025-10-12 09:39:23] Moved right to (1, 3)
+[2025-10-12 09:39:23] Moved right to (2, 3)
+[2025-10-12 09:39:23] Moved down to (2, 4)
+[2025-10-12 09:39:23] Moved right to (3, 4)
+[2025-10-12 09:39:23] Moved right to (4, 4)
+[2025-10-12 09:39:23] Goal reached in 6 steps! Path: [(0, 2), (0, 3), (1, 3), (2, 3), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:39:24] Starting test run from (0, 0)
+[2025-10-12 09:39:24] Moved right to (1, 0)
+[2025-10-12 09:39:25] Moved right to (2, 0)
+[2025-10-12 09:39:25] Moved down to (2, 1)
+[2025-10-12 09:39:25] Moved right to (3, 1)
+[2025-10-12 09:39:25] Moved right to (4, 1)
+[2025-10-12 09:39:25] Moved down to (4, 2)
+[2025-10-12 09:39:25] Moved down to (4, 3)
+[2025-10-12 09:39:25] Moved down to (4, 4)
+[2025-10-12 09:39:25] Goal reached in 8 steps! Path: [(0, 0), (1, 0), (2, 0), (2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:26] Starting test run from (3, 4)
+[2025-10-12 09:39:26] Moved right to (4, 4)
+[2025-10-12 09:39:26] Goal reached in 1 steps! Path: [(3, 4), (4, 4)]
+[2025-10-12 09:39:27] Starting test run from (4, 1)
+[2025-10-12 09:39:27] Moved down to (4, 2)
+[2025-10-12 09:39:28] Moved down to (4, 3)
+[2025-10-12 09:39:28] Moved down to (4, 4)
+[2025-10-12 09:39:28] Goal reached in 3 steps! Path: [(4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:29] Starting test run from (4, 4)
+[2025-10-12 09:39:29] Goal reached in 0 steps! Path: [(4, 4)]
+[2025-10-12 09:39:30] Starting test run from (3, 1)
+[2025-10-12 09:39:30] Moved right to (4, 1)
+[2025-10-12 09:39:30] Moved down to (4, 2)
+[2025-10-12 09:39:30] Moved down to (4, 3)
+[2025-10-12 09:39:30] Moved down to (4, 4)
+[2025-10-12 09:39:30] Goal reached in 4 steps! Path: [(3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:31] Starting test run from (4, 3)
+[2025-10-12 09:39:31] Moved down to (4, 4)
+[2025-10-12 09:39:31] Goal reached in 1 steps! Path: [(4, 3), (4, 4)]
+[2025-10-12 09:39:32] Starting test run from (3, 0)
+[2025-10-12 09:39:32] Moved right to (4, 0)
+[2025-10-12 09:39:32] Moved down to (4, 1)
+[2025-10-12 09:39:32] Moved down to (4, 2)
+[2025-10-12 09:39:33] Moved down to (4, 3)
+[2025-10-12 09:39:33] Moved down to (4, 4)
+[2025-10-12 09:39:33] Goal reached in 5 steps! Path: [(3, 0), (4, 0), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:34] Starting test run from (2, 2)
+[2025-10-12 09:39:34] Moved right to (3, 2)
+[2025-10-12 09:39:34] Moved right to (4, 2)
+[2025-10-12 09:39:34] Moved down to (4, 3)
+[2025-10-12 09:39:34] Moved down to (4, 4)
+[2025-10-12 09:39:34] Goal reached in 4 steps! Path: [(2, 2), (3, 2), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:35] Starting test run from (3, 1)
+[2025-10-12 09:39:35] Moved right to (4, 1)
+[2025-10-12 09:39:35] Moved down to (4, 2)
+[2025-10-12 09:39:35] Moved down to (4, 3)
+[2025-10-12 09:39:35] Moved down to (4, 4)
+[2025-10-12 09:39:36] Goal reached in 4 steps! Path: [(3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:37] Starting test run from (3, 0)
+[2025-10-12 09:39:37] Moved right to (4, 0)
+[2025-10-12 09:39:37] Moved down to (4, 1)
+[2025-10-12 09:39:37] Moved down to (4, 2)
+[2025-10-12 09:39:37] Moved down to (4, 3)
+[2025-10-12 09:39:37] Moved down to (4, 4)
+[2025-10-12 09:39:37] Goal reached in 5 steps! Path: [(3, 0), (4, 0), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:38] Starting test run from (2, 0)
+[2025-10-12 09:39:38] Moved down to (2, 1)
+[2025-10-12 09:39:38] Moved right to (3, 1)
+[2025-10-12 09:39:38] Moved right to (4, 1)
+[2025-10-12 09:39:38] Moved down to (4, 2)
+[2025-10-12 09:39:38] Moved down to (4, 3)
+[2025-10-12 09:39:39] Moved down to (4, 4)
+[2025-10-12 09:39:39] Goal reached in 6 steps! Path: [(2, 0), (2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:40] Starting test run from (2, 3)
+[2025-10-12 09:39:40] Moved down to (2, 4)
+[2025-10-12 09:39:40] Moved right to (3, 4)
+[2025-10-12 09:39:40] Moved right to (4, 4)
+[2025-10-12 09:39:40] Goal reached in 3 steps! Path: [(2, 3), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:39:41] Starting test run from (4, 4)
+[2025-10-12 09:39:41] Goal reached in 0 steps! Path: [(4, 4)]
+[2025-10-12 09:39:42] Starting test run from (3, 4)
+[2025-10-12 09:39:42] Moved right to (4, 4)
+[2025-10-12 09:39:42] Goal reached in 1 steps! Path: [(3, 4), (4, 4)]
+[2025-10-12 09:39:43] Starting test run from (0, 0)
+[2025-10-12 09:39:43] Moved right to (1, 0)
+[2025-10-12 09:39:43] Moved right to (2, 0)
+[2025-10-12 09:39:43] Moved down to (2, 1)
+[2025-10-12 09:39:43] Moved right to (3, 1)
+[2025-10-12 09:39:44] Moved right to (4, 1)
+[2025-10-12 09:39:44] Moved down to (4, 2)
+[2025-10-12 09:39:44] Moved down to (4, 3)
+[2025-10-12 09:39:44] Moved down to (4, 4)
+[2025-10-12 09:39:44] Goal reached in 8 steps! Path: [(0, 0), (1, 0), (2, 0), (2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:45] Starting test run from (4, 1)
+[2025-10-12 09:39:45] Moved down to (4, 2)
+[2025-10-12 09:39:45] Moved down to (4, 3)
+[2025-10-12 09:39:45] Moved down to (4, 4)
+[2025-10-12 09:39:45] Goal reached in 3 steps! Path: [(4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:46] Starting test run from (0, 4)
+[2025-10-12 09:39:46] Moved right to (1, 4)
+[2025-10-12 09:39:46] Moved right to (2, 4)
+[2025-10-12 09:39:46] Moved right to (3, 4)
+[2025-10-12 09:39:47] Moved right to (4, 4)
+[2025-10-12 09:39:47] Goal reached in 4 steps! Path: [(0, 4), (1, 4), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:39:48] Starting test run from (3, 0)
+[2025-10-12 09:39:48] Moved right to (4, 0)
+[2025-10-12 09:39:48] Moved down to (4, 1)
+[2025-10-12 09:39:48] Moved down to (4, 2)
+[2025-10-12 09:39:48] Moved down to (4, 3)
+[2025-10-12 09:39:48] Moved down to (4, 4)
+[2025-10-12 09:39:48] Goal reached in 5 steps! Path: [(3, 0), (4, 0), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:49] Starting test run from (2, 2)
+[2025-10-12 09:39:49] Moved right to (3, 2)
+[2025-10-12 09:39:49] Moved right to (4, 2)
+[2025-10-12 09:39:49] Moved down to (4, 3)
+[2025-10-12 09:39:49] Moved down to (4, 4)
+[2025-10-12 09:39:50] Goal reached in 4 steps! Path: [(2, 2), (3, 2), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:51] Starting test run from (0, 2)
+[2025-10-12 09:39:51] Moved down to (0, 3)
+[2025-10-12 09:39:51] Moved right to (1, 3)
+[2025-10-12 09:39:51] Moved right to (2, 3)
+[2025-10-12 09:39:51] Moved down to (2, 4)
+[2025-10-12 09:39:51] Moved right to (3, 4)
+[2025-10-12 09:39:51] Moved right to (4, 4)
+[2025-10-12 09:39:51] Goal reached in 6 steps! Path: [(0, 2), (0, 3), (1, 3), (2, 3), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:39:52] Starting test run from (4, 1)
+[2025-10-12 09:39:52] Moved down to (4, 2)
+[2025-10-12 09:39:52] Moved down to (4, 3)
+[2025-10-12 09:39:52] Moved down to (4, 4)
+[2025-10-12 09:39:52] Goal reached in 3 steps! Path: [(4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:53] Starting test run from (0, 3)
+[2025-10-12 09:39:53] Moved right to (1, 3)
+[2025-10-12 09:39:54] Moved right to (2, 3)
+[2025-10-12 09:39:54] Moved down to (2, 4)
+[2025-10-12 09:39:54] Moved right to (3, 4)
+[2025-10-12 09:39:54] Moved right to (4, 4)
+[2025-10-12 09:39:54] Goal reached in 5 steps! Path: [(0, 3), (1, 3), (2, 3), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:39:55] Starting test run from (2, 0)
+[2025-10-12 09:39:55] Moved down to (2, 1)
+[2025-10-12 09:39:55] Moved right to (3, 1)
+[2025-10-12 09:39:55] Moved right to (4, 1)
+[2025-10-12 09:39:55] Moved down to (4, 2)
+[2025-10-12 09:39:55] Moved down to (4, 3)
+[2025-10-12 09:39:55] Moved down to (4, 4)
+[2025-10-12 09:39:56] Goal reached in 6 steps! Path: [(2, 0), (2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:57] Starting test run from (3, 1)
+[2025-10-12 09:39:57] Moved right to (4, 1)
+[2025-10-12 09:39:57] Moved down to (4, 2)
+[2025-10-12 09:39:57] Moved down to (4, 3)
+[2025-10-12 09:39:57] Moved down to (4, 4)
+[2025-10-12 09:39:57] Goal reached in 4 steps! Path: [(3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:39:58] Starting test run from (4, 4)
+[2025-10-12 09:39:58] Goal reached in 0 steps! Path: [(4, 4)]
+[2025-10-12 09:39:59] Starting test run from (2, 3)
+[2025-10-12 09:39:59] Moved down to (2, 4)
+[2025-10-12 09:39:59] Moved right to (3, 4)
+[2025-10-12 09:39:59] Moved right to (4, 4)
+[2025-10-12 09:39:59] Goal reached in 3 steps! Path: [(2, 3), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:40:00] Starting test run from (0, 4)
+[2025-10-12 09:40:00] Moved right to (1, 4)
+[2025-10-12 09:40:00] Moved right to (2, 4)
+[2025-10-12 09:40:01] Moved right to (3, 4)
+[2025-10-12 09:40:01] Moved right to (4, 4)
+[2025-10-12 09:40:01] Goal reached in 4 steps! Path: [(0, 4), (1, 4), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:40:02] Starting test run from (4, 3)
+[2025-10-12 09:40:02] Moved down to (4, 4)
+[2025-10-12 09:40:02] Goal reached in 1 steps! Path: [(4, 3), (4, 4)]
+[2025-10-12 09:40:03] Starting test run from (2, 1)
+[2025-10-12 09:40:03] Moved right to (3, 1)
+[2025-10-12 09:40:03] Moved right to (4, 1)
+[2025-10-12 09:40:03] Moved down to (4, 2)
+[2025-10-12 09:40:03] Moved down to (4, 3)
+[2025-10-12 09:40:03] Moved down to (4, 4)
+[2025-10-12 09:40:03] Goal reached in 5 steps! Path: [(2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:04] Starting test run from (4, 4)
+[2025-10-12 09:40:04] Goal reached in 0 steps! Path: [(4, 4)]
+[2025-10-12 09:40:05] Starting test run from (2, 4)
+[2025-10-12 09:40:05] Moved right to (3, 4)
+[2025-10-12 09:40:05] Moved right to (4, 4)
+[2025-10-12 09:40:06] Goal reached in 2 steps! Path: [(2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:40:07] Starting test run from (4, 4)
+[2025-10-12 09:40:07] Goal reached in 0 steps! Path: [(4, 4)]
+[2025-10-12 09:40:08] Starting test run from (1, 0)
+[2025-10-12 09:40:08] Moved right to (2, 0)
+[2025-10-12 09:40:08] Moved down to (2, 1)
+[2025-10-12 09:40:08] Moved right to (3, 1)
+[2025-10-12 09:40:08] Moved right to (4, 1)
+[2025-10-12 09:40:08] Moved down to (4, 2)
+[2025-10-12 09:40:08] Moved down to (4, 3)
+[2025-10-12 09:40:08] Moved down to (4, 4)
+[2025-10-12 09:40:08] Goal reached in 7 steps! Path: [(1, 0), (2, 0), (2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:09] Starting test run from (4, 2)
+[2025-10-12 09:40:09] Moved down to (4, 3)
+[2025-10-12 09:40:09] Moved down to (4, 4)
+[2025-10-12 09:40:09] Goal reached in 2 steps! Path: [(4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:10] Starting test run from (3, 2)
+[2025-10-12 09:40:10] Moved right to (4, 2)
+[2025-10-12 09:40:11] Moved down to (4, 3)
+[2025-10-12 09:40:11] Moved down to (4, 4)
+[2025-10-12 09:40:11] Goal reached in 3 steps! Path: [(3, 2), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:12] Starting test run from (1, 3)
+[2025-10-12 09:40:12] Moved right to (2, 3)
+[2025-10-12 09:40:12] Moved down to (2, 4)
+[2025-10-12 09:40:12] Moved right to (3, 4)
+[2025-10-12 09:40:12] Moved right to (4, 4)
+[2025-10-12 09:40:12] Goal reached in 4 steps! Path: [(1, 3), (2, 3), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:40:13] Starting test run from (1, 0)
+[2025-10-12 09:40:13] Moved right to (2, 0)
+[2025-10-12 09:40:13] Moved down to (2, 1)
+[2025-10-12 09:40:13] Moved right to (3, 1)
+[2025-10-12 09:40:14] Moved right to (4, 1)
+[2025-10-12 09:40:14] Moved down to (4, 2)
+[2025-10-12 09:40:14] Moved down to (4, 3)
+[2025-10-12 09:40:14] Moved down to (4, 4)
+[2025-10-12 09:40:14] Goal reached in 7 steps! Path: [(1, 0), (2, 0), (2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:15] Starting test run from (4, 1)
+[2025-10-12 09:40:15] Moved down to (4, 2)
+[2025-10-12 09:40:15] Moved down to (4, 3)
+[2025-10-12 09:40:15] Moved down to (4, 4)
+[2025-10-12 09:40:15] Goal reached in 3 steps! Path: [(4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:16] Starting test run from (2, 1)
+[2025-10-12 09:40:16] Moved right to (3, 1)
+[2025-10-12 09:40:16] Moved right to (4, 1)
+[2025-10-12 09:40:16] Moved down to (4, 2)
+[2025-10-12 09:40:17] Moved down to (4, 3)
+[2025-10-12 09:40:17] Moved down to (4, 4)
+[2025-10-12 09:40:17] Goal reached in 5 steps! Path: [(2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:18] Starting test run from (0, 1)
+[2025-10-12 09:40:18] Moved down to (0, 2)
+[2025-10-12 09:40:18] Moved down to (0, 3)
+[2025-10-12 09:40:18] Moved right to (1, 3)
+[2025-10-12 09:40:18] Moved right to (2, 3)
+[2025-10-12 09:40:18] Moved down to (2, 4)
+[2025-10-12 09:40:18] Moved right to (3, 4)
+[2025-10-12 09:40:18] Moved right to (4, 4)
+[2025-10-12 09:40:18] Goal reached in 7 steps! Path: [(0, 1), (0, 2), (0, 3), (1, 3), (2, 3), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:40:19] Starting test run from (2, 2)
+[2025-10-12 09:40:19] Moved right to (3, 2)
+[2025-10-12 09:40:20] Moved right to (4, 2)
+[2025-10-12 09:40:20] Moved down to (4, 3)
+[2025-10-12 09:40:20] Moved down to (4, 4)
+[2025-10-12 09:40:20] Goal reached in 4 steps! Path: [(2, 2), (3, 2), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:21] Starting test run from (4, 2)
+[2025-10-12 09:40:21] Moved down to (4, 3)
+[2025-10-12 09:40:21] Moved down to (4, 4)
+[2025-10-12 09:40:21] Goal reached in 2 steps! Path: [(4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:22] Starting test run from (0, 0)
+[2025-10-12 09:40:22] Moved right to (1, 0)
+[2025-10-12 09:40:22] Moved right to (2, 0)
+[2025-10-12 09:40:22] Moved down to (2, 1)
+[2025-10-12 09:40:22] Moved right to (3, 1)
+[2025-10-12 09:40:22] Moved right to (4, 1)
+[2025-10-12 09:40:23] Moved down to (4, 2)
+[2025-10-12 09:40:23] Moved down to (4, 3)
+[2025-10-12 09:40:23] Moved down to (4, 4)
+[2025-10-12 09:40:23] Goal reached in 8 steps! Path: [(0, 0), (1, 0), (2, 0), (2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:24] Starting test run from (2, 4)
+[2025-10-12 09:40:24] Moved right to (3, 4)
+[2025-10-12 09:40:24] Moved right to (4, 4)
+[2025-10-12 09:40:24] Goal reached in 2 steps! Path: [(2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:40:25] Starting test run from (4, 2)
+[2025-10-12 09:40:25] Moved down to (4, 3)
+[2025-10-12 09:40:25] Moved down to (4, 4)
+[2025-10-12 09:40:25] Goal reached in 2 steps! Path: [(4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:26] Starting test run from (0, 4)
+[2025-10-12 09:40:26] Moved right to (1, 4)
+[2025-10-12 09:40:26] Moved right to (2, 4)
+[2025-10-12 09:40:27] Moved right to (3, 4)
+[2025-10-12 09:40:27] Moved right to (4, 4)
+[2025-10-12 09:40:27] Goal reached in 4 steps! Path: [(0, 4), (1, 4), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:40:28] Starting test run from (1, 3)
+[2025-10-12 09:40:28] Moved right to (2, 3)
+[2025-10-12 09:40:28] Moved down to (2, 4)
+[2025-10-12 09:40:28] Moved right to (3, 4)
+[2025-10-12 09:40:28] Moved right to (4, 4)
+[2025-10-12 09:40:28] Goal reached in 4 steps! Path: [(1, 3), (2, 3), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:40:29] Starting test run from (3, 1)
+[2025-10-12 09:40:29] Moved right to (4, 1)
+[2025-10-12 09:40:29] Moved down to (4, 2)
+[2025-10-12 09:40:29] Moved down to (4, 3)
+[2025-10-12 09:40:29] Moved down to (4, 4)
+[2025-10-12 09:40:30] Goal reached in 4 steps! Path: [(3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:31] Starting test run from (3, 1)
+[2025-10-12 09:40:31] Moved right to (4, 1)
+[2025-10-12 09:40:31] Moved down to (4, 2)
+[2025-10-12 09:40:31] Moved down to (4, 3)
+[2025-10-12 09:40:31] Moved down to (4, 4)
+[2025-10-12 09:40:31] Goal reached in 4 steps! Path: [(3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:32] Starting test run from (2, 1)
+[2025-10-12 09:40:32] Moved right to (3, 1)
+[2025-10-12 09:40:32] Moved right to (4, 1)
+[2025-10-12 09:40:32] Moved down to (4, 2)
+[2025-10-12 09:40:32] Moved down to (4, 3)
+[2025-10-12 09:40:32] Moved down to (4, 4)
+[2025-10-12 09:40:32] Goal reached in 5 steps! Path: [(2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:33] Starting test run from (4, 0)
+[2025-10-12 09:40:33] Moved down to (4, 1)
+[2025-10-12 09:40:34] Moved down to (4, 2)
+[2025-10-12 09:40:34] Moved down to (4, 3)
+[2025-10-12 09:40:34] Moved down to (4, 4)
+[2025-10-12 09:40:34] Goal reached in 4 steps! Path: [(4, 0), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:35] Starting test run from (3, 2)
+[2025-10-12 09:40:35] Moved right to (4, 2)
+[2025-10-12 09:40:35] Moved down to (4, 3)
+[2025-10-12 09:40:35] Moved down to (4, 4)
+[2025-10-12 09:40:35] Goal reached in 3 steps! Path: [(3, 2), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:36] Starting test run from (3, 1)
+[2025-10-12 09:40:36] Moved right to (4, 1)
+[2025-10-12 09:40:36] Moved down to (4, 2)
+[2025-10-12 09:40:36] Moved down to (4, 3)
+[2025-10-12 09:40:36] Moved down to (4, 4)
+[2025-10-12 09:40:37] Goal reached in 4 steps! Path: [(3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:38] Starting test run from (3, 4)
+[2025-10-12 09:40:38] Moved right to (4, 4)
+[2025-10-12 09:40:38] Goal reached in 1 steps! Path: [(3, 4), (4, 4)]
+[2025-10-12 09:40:39] Starting test run from (2, 1)
+[2025-10-12 09:40:39] Moved right to (3, 1)
+[2025-10-12 09:40:39] Moved right to (4, 1)
+[2025-10-12 09:40:39] Moved down to (4, 2)
+[2025-10-12 09:40:39] Moved down to (4, 3)
+[2025-10-12 09:40:39] Moved down to (4, 4)
+[2025-10-12 09:40:39] Goal reached in 5 steps! Path: [(2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:40] Starting test run from (2, 4)
+[2025-10-12 09:40:40] Moved right to (3, 4)
+[2025-10-12 09:40:40] Moved right to (4, 4)
+[2025-10-12 09:40:40] Goal reached in 2 steps! Path: [(2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:40:41] Starting test run from (2, 2)
+[2025-10-12 09:40:41] Moved right to (3, 2)
+[2025-10-12 09:40:42] Moved right to (4, 2)
+[2025-10-12 09:40:42] Moved down to (4, 3)
+[2025-10-12 09:40:42] Moved down to (4, 4)
+[2025-10-12 09:40:42] Goal reached in 4 steps! Path: [(2, 2), (3, 2), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:43] Starting test run from (2, 1)
+[2025-10-12 09:40:43] Moved right to (3, 1)
+[2025-10-12 09:40:43] Moved right to (4, 1)
+[2025-10-12 09:40:43] Moved down to (4, 2)
+[2025-10-12 09:40:43] Moved down to (4, 3)
+[2025-10-12 09:40:43] Moved down to (4, 4)
+[2025-10-12 09:40:43] Goal reached in 5 steps! Path: [(2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:44] Starting test run from (1, 4)
+[2025-10-12 09:40:44] Moved right to (2, 4)
+[2025-10-12 09:40:44] Moved right to (3, 4)
+[2025-10-12 09:40:45] Moved right to (4, 4)
+[2025-10-12 09:40:45] Goal reached in 3 steps! Path: [(1, 4), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:40:46] Starting test run from (0, 2)
+[2025-10-12 09:40:46] Moved down to (0, 3)
+[2025-10-12 09:40:46] Moved right to (1, 3)
+[2025-10-12 09:40:46] Moved right to (2, 3)
+[2025-10-12 09:40:46] Moved down to (2, 4)
+[2025-10-12 09:40:46] Moved right to (3, 4)
+[2025-10-12 09:40:46] Moved right to (4, 4)
+[2025-10-12 09:40:46] Goal reached in 6 steps! Path: [(0, 2), (0, 3), (1, 3), (2, 3), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:40:47] Starting test run from (2, 3)
+[2025-10-12 09:40:47] Moved down to (2, 4)
+[2025-10-12 09:40:47] Moved right to (3, 4)
+[2025-10-12 09:40:47] Moved right to (4, 4)
+[2025-10-12 09:40:48] Goal reached in 3 steps! Path: [(2, 3), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:40:49] Starting test run from (3, 1)
+[2025-10-12 09:40:49] Moved right to (4, 1)
+[2025-10-12 09:40:49] Moved down to (4, 2)
+[2025-10-12 09:40:49] Moved down to (4, 3)
+[2025-10-12 09:40:49] Moved down to (4, 4)
+[2025-10-12 09:40:49] Goal reached in 4 steps! Path: [(3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:50] Starting test run from (4, 2)
+[2025-10-12 09:40:50] Moved down to (4, 3)
+[2025-10-12 09:40:50] Moved down to (4, 4)
+[2025-10-12 09:40:50] Goal reached in 2 steps! Path: [(4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:51] Starting test run from (0, 0)
+[2025-10-12 09:40:51] Moved right to (1, 0)
+[2025-10-12 09:40:51] Moved right to (2, 0)
+[2025-10-12 09:40:51] Moved down to (2, 1)
+[2025-10-12 09:40:51] Moved right to (3, 1)
+[2025-10-12 09:40:52] Moved right to (4, 1)
+[2025-10-12 09:40:52] Moved down to (4, 2)
+[2025-10-12 09:40:52] Moved down to (4, 3)
+[2025-10-12 09:40:52] Moved down to (4, 4)
+[2025-10-12 09:40:52] Goal reached in 8 steps! Path: [(0, 0), (1, 0), (2, 0), (2, 1), (3, 1), (4, 1), (4, 2), (4, 3), (4, 4)]
+[2025-10-12 09:40:53] Starting test run from (1, 3)
+[2025-10-12 09:40:53] Moved right to (2, 3)
+[2025-10-12 09:40:53] Moved down to (2, 4)
+[2025-10-12 09:40:53] Moved right to (3, 4)
+[2025-10-12 09:40:53] Moved right to (4, 4)
+[2025-10-12 09:40:53] Goal reached in 4 steps! Path: [(1, 3), (2, 3), (2, 4), (3, 4), (4, 4)]
+[2025-10-12 09:40:54] Starting test run from (4, 3)
+[2025-10-12 09:40:54] Moved down to (4, 4)
+[2025-10-12 09:40:55] Goal reached in 1 steps! Path: [(4, 3), (4, 4)]
+[2025-10-12 09:40:56] Starting test run from (0, 0)
+[2025-10-12 09:40:56] Moved right to (1, 0)
+[2025-10-12 09:40:56] Autonomous loop ended by user.
+[2025-10-12 09:46:56] Starting test run from (18, 18)
+[2025-10-12 09:46:56] Moved up to (18, 17)
+[2025-10-12 09:46:56] Moved left to (17, 17)
+[2025-10-12 09:46:56] Moved up to (17, 16)
+[2025-10-12 09:46:56] Moved up to (17, 15)
+[2025-10-12 09:46:56] Moved right to (18, 15)
+[2025-10-12 09:46:56] Moved down to (18, 16)
+[2025-10-12 09:46:56] Moved up to (18, 15)
+[2025-10-12 09:46:56] Moved down to (18, 16)
+[2025-10-12 09:46:56] Moved up to (18, 15)
+[2025-10-12 09:46:56] Moved down to (18, 16)
+[2025-10-12 09:46:57] Moved up to (18, 15)
+[2025-10-12 09:46:57] Moved down to (18, 16)
+[2025-10-12 09:46:57] Moved up to (18, 15)
+[2025-10-12 09:46:57] Moved down to (18, 16)
+[2025-10-12 09:46:57] Moved up to (18, 15)
+[2025-10-12 09:46:57] Moved down to (18, 16)
+[2025-10-12 09:46:57] Moved up to (18, 15)
+[2025-10-12 09:46:57] Moved down to (18, 16)
+[2025-10-12 09:46:57] Moved up to (18, 15)
+[2025-10-12 09:46:57] Moved down to (18, 16)
+[2025-10-12 09:46:57] Moved up to (18, 15)
+[2025-10-12 09:46:57] Moved down to (18, 16)
+[2025-10-12 09:46:57] Moved up to (18, 15)
+[2025-10-12 09:46:57] Moved down to (18, 16)
+[2025-10-12 09:46:57] Moved up to (18, 15)
+[2025-10-12 09:46:57] Moved down to (18, 16)
+[2025-10-12 09:46:57] Moved up to (18, 15)
+[2025-10-12 09:46:57] Moved down to (18, 16)
+[2025-10-12 09:46:57] Moved up to (18, 15)
+[2025-10-12 09:46:58] Moved down to (18, 16)
+[2025-10-12 09:46:58] Moved up to (18, 15)
+[2025-10-12 09:46:58] Moved down to (18, 16)
+[2025-10-12 09:46:58] Moved up to (18, 15)
+[2025-10-12 09:46:58] Moved down to (18, 16)
+[2025-10-12 09:46:58] Moved up to (18, 15)
+[2025-10-12 09:46:58] Moved down to (18, 16)
+[2025-10-12 09:46:58] Moved up to (18, 15)
+[2025-10-12 09:46:58] Moved down to (18, 16)
+[2025-10-12 09:46:58] Moved up to (18, 15)
+[2025-10-12 09:46:58] Moved down to (18, 16)
+[2025-10-12 09:46:58] Moved up to (18, 15)
+[2025-10-12 09:46:58] Moved down to (18, 16)
+[2025-10-12 09:46:58] Moved up to (18, 15)
+[2025-10-12 09:46:58] Moved down to (18, 16)
+[2025-10-12 09:46:58] Moved up to (18, 15)
+[2025-10-12 09:46:58] Moved down to (18, 16)
+[2025-10-12 09:46:58] Moved up to (18, 15)
+[2025-10-12 09:46:58] Moved down to (18, 16)
+[2025-10-12 09:46:58] Moved up to (18, 15)
+[2025-10-12 09:46:59] Moved down to (18, 16)
+[2025-10-12 09:46:59] Moved up to (18, 15)
+[2025-10-12 09:46:59] Moved down to (18, 16)
+[2025-10-12 09:46:59] Moved up to (18, 15)
+[2025-10-12 09:46:59] Moved down to (18, 16)
+[2025-10-12 09:46:59] Moved up to (18, 15)
+[2025-10-12 09:46:59] Moved down to (18, 16)
+[2025-10-12 09:46:59] Moved up to (18, 15)
+[2025-10-12 09:46:59] Moved down to (18, 16)
+[2025-10-12 09:46:59] Moved up to (18, 15)
+[2025-10-12 09:46:59] Moved down to (18, 16)
+[2025-10-12 09:46:59] Moved up to (18, 15)
+[2025-10-12 09:46:59] Moved down to (18, 16)
+[2025-10-12 09:46:59] Moved up to (18, 15)
+[2025-10-12 09:46:59] Moved down to (18, 16)
+[2025-10-12 09:46:59] Moved up to (18, 15)
+[2025-10-12 09:46:59] Moved down to (18, 16)
+[2025-10-12 09:46:59] Moved up to (18, 15)
+[2025-10-12 09:46:59] Moved down to (18, 16)
+[2025-10-12 09:46:59] Moved up to (18, 15)
+[2025-10-12 09:47:00] Moved down to (18, 16)
+[2025-10-12 09:47:00] Moved up to (18, 15)
+[2025-10-12 09:47:00] Moved down to (18, 16)
+[2025-10-12 09:47:00] Moved up to (18, 15)
+[2025-10-12 09:47:00] Moved down to (18, 16)
+[2025-10-12 09:47:00] Moved up to (18, 15)
+[2025-10-12 09:47:00] Moved down to (18, 16)
+[2025-10-12 09:47:00] Moved up to (18, 15)
+[2025-10-12 09:47:00] Moved down to (18, 16)
+[2025-10-12 09:47:00] Moved up to (18, 15)
+[2025-10-12 09:47:00] Moved down to (18, 16)
+[2025-10-12 09:47:00] Moved up to (18, 15)
+[2025-10-12 09:47:00] Moved down to (18, 16)
+[2025-10-12 09:47:00] Moved up to (18, 15)
+[2025-10-12 09:47:00] Moved down to (18, 16)
+[2025-10-12 09:47:00] Moved up to (18, 15)
+[2025-10-12 09:47:00] Moved down to (18, 16)
+[2025-10-12 09:47:00] Moved up to (18, 15)
+[2025-10-12 09:47:00] Moved down to (18, 16)
+[2025-10-12 09:47:01] Moved up to (18, 15)
+[2025-10-12 09:47:01] Moved down to (18, 16)
+[2025-10-12 09:47:01] Moved up to (18, 15)
+[2025-10-12 09:47:01] Moved down to (18, 16)
+[2025-10-12 09:47:01] Moved up to (18, 15)
+[2025-10-12 09:47:01] Moved down to (18, 16)
+[2025-10-12 09:47:01] Moved up to (18, 15)
+[2025-10-12 09:47:01] Moved down to (18, 16)
+[2025-10-12 09:47:01] Moved up to (18, 15)
+[2025-10-12 09:47:01] Moved down to (18, 16)
+[2025-10-12 09:47:01] Moved up to (18, 15)
+[2025-10-12 09:47:01] Moved down to (18, 16)
+[2025-10-12 09:47:01] Failed to reach goal. Path: [(18, 18), (18, 17), (17, 17), (17, 16), (17, 15), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16), (18, 15), (18, 16)]
+[2025-10-12 09:47:02] Starting test run from (28, 15)
+[2025-10-12 09:47:02] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:02] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:02] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:02] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:02] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:02] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:02] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:02] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:03] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:04] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:05] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:06] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:07] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:07] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:07] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:07] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:07] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:07] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:07] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:07] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:07] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:07] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:07] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:07] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:07] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:07] Bumped into wall at (28, 15) trying to go right
+[2025-10-12 09:47:07] Failed to reach goal. Path: [(28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15), (28, 15)]
+[2025-10-12 09:47:08] Starting test run from (1, 47)
+[2025-10-12 09:47:08] Moved down to (1, 48)
+[2025-10-12 09:47:08] Moved up to (1, 47)
+[2025-10-12 09:47:08] Moved down to (1, 48)
+[2025-10-12 09:47:08] Moved up to (1, 47)
+[2025-10-12 09:47:08] Moved down to (1, 48)
+[2025-10-12 09:47:09] Moved up to (1, 47)
+[2025-10-12 09:47:09] Moved down to (1, 48)
+[2025-10-12 09:47:09] Moved up to (1, 47)
+[2025-10-12 09:47:09] Moved down to (1, 48)
+[2025-10-12 09:47:09] Moved up to (1, 47)
+[2025-10-12 09:47:09] Moved down to (1, 48)
+[2025-10-12 09:47:09] Moved up to (1, 47)
+[2025-10-12 09:47:09] Moved down to (1, 48)
+[2025-10-12 09:47:09] Moved up to (1, 47)
+[2025-10-12 09:47:09] Moved down to (1, 48)
+[2025-10-12 09:47:09] Moved up to (1, 47)
+[2025-10-12 09:47:09] Moved down to (1, 48)
+[2025-10-12 09:47:09] Moved up to (1, 47)
+[2025-10-12 09:47:09] Moved down to (1, 48)
+[2025-10-12 09:47:09] Moved up to (1, 47)
+[2025-10-12 09:47:09] Moved down to (1, 48)
+[2025-10-12 09:47:09] Moved up to (1, 47)
+[2025-10-12 09:47:09] Moved down to (1, 48)
+[2025-10-12 09:47:09] Moved up to (1, 47)
+[2025-10-12 09:47:09] Moved down to (1, 48)
+[2025-10-12 09:47:10] Moved up to (1, 47)
+[2025-10-12 09:47:10] Moved down to (1, 48)
+[2025-10-12 09:47:10] Moved up to (1, 47)
+[2025-10-12 09:47:10] Moved down to (1, 48)
+[2025-10-12 09:47:10] Moved up to (1, 47)
+[2025-10-12 09:47:10] Moved down to (1, 48)
+[2025-10-12 09:47:10] Moved up to (1, 47)
+[2025-10-12 09:47:10] Moved down to (1, 48)
+[2025-10-12 09:47:10] Moved up to (1, 47)
+[2025-10-12 09:47:10] Moved down to (1, 48)
+[2025-10-12 09:47:10] Moved up to (1, 47)
+[2025-10-12 09:47:10] Moved down to (1, 48)
+[2025-10-12 09:47:10] Moved up to (1, 47)
+[2025-10-12 09:47:10] Moved down to (1, 48)
+[2025-10-12 09:47:10] Moved up to (1, 47)
+[2025-10-12 09:47:10] Moved down to (1, 48)
+[2025-10-12 09:47:10] Moved up to (1, 47)
+[2025-10-12 09:47:10] Moved down to (1, 48)
+[2025-10-12 09:47:10] Moved up to (1, 47)
+[2025-10-12 09:47:11] Moved down to (1, 48)
+[2025-10-12 09:47:11] Moved up to (1, 47)
+[2025-10-12 09:47:11] Moved down to (1, 48)
+[2025-10-12 09:47:11] Moved up to (1, 47)
+[2025-10-12 09:47:11] Moved down to (1, 48)
+[2025-10-12 09:47:11] Moved up to (1, 47)
+[2025-10-12 09:47:11] Moved down to (1, 48)
+[2025-10-12 09:47:11] Moved up to (1, 47)
+[2025-10-12 09:47:11] Moved down to (1, 48)
+[2025-10-12 09:47:11] Moved up to (1, 47)
+[2025-10-12 09:47:11] Moved down to (1, 48)
+[2025-10-12 09:47:11] Moved up to (1, 47)
+[2025-10-12 09:47:11] Moved down to (1, 48)
+[2025-10-12 09:47:11] Moved up to (1, 47)
+[2025-10-12 09:47:11] Moved down to (1, 48)
+[2025-10-12 09:47:11] Moved up to (1, 47)
+[2025-10-12 09:47:11] Moved down to (1, 48)
+[2025-10-12 09:47:11] Moved up to (1, 47)
+[2025-10-12 09:47:11] Moved down to (1, 48)
+[2025-10-12 09:47:11] Moved up to (1, 47)
+[2025-10-12 09:47:12] Moved down to (1, 48)
+[2025-10-12 09:47:12] Moved up to (1, 47)
+[2025-10-12 09:47:12] Moved down to (1, 48)
+[2025-10-12 09:47:12] Moved up to (1, 47)
+[2025-10-12 09:47:12] Moved down to (1, 48)
+[2025-10-12 09:47:12] Moved up to (1, 47)
+[2025-10-12 09:47:12] Moved down to (1, 48)
+[2025-10-12 09:47:12] Moved up to (1, 47)
+[2025-10-12 09:47:12] Moved down to (1, 48)
+[2025-10-12 09:47:12] Moved up to (1, 47)
+[2025-10-12 09:47:12] Moved down to (1, 48)
+[2025-10-12 09:47:12] Moved up to (1, 47)
+[2025-10-12 09:47:12] Moved down to (1, 48)
+[2025-10-12 09:47:12] Moved up to (1, 47)
+[2025-10-12 09:47:12] Moved down to (1, 48)
+[2025-10-12 09:47:12] Moved up to (1, 47)
+[2025-10-12 09:47:12] Moved down to (1, 48)
+[2025-10-12 09:47:12] Moved up to (1, 47)
+[2025-10-12 09:47:12] Moved down to (1, 48)
+[2025-10-12 09:47:13] Moved up to (1, 47)
+[2025-10-12 09:47:13] Moved down to (1, 48)
+[2025-10-12 09:47:13] Moved up to (1, 47)
+[2025-10-12 09:47:13] Moved down to (1, 48)
+[2025-10-12 09:47:13] Moved up to (1, 47)
+[2025-10-12 09:47:13] Moved down to (1, 48)
+[2025-10-12 09:47:13] Moved up to (1, 47)
+[2025-10-12 09:47:13] Moved down to (1, 48)
+[2025-10-12 09:47:13] Moved up to (1, 47)
+[2025-10-12 09:47:13] Moved down to (1, 48)
+[2025-10-12 09:47:13] Moved up to (1, 47)
+[2025-10-12 09:47:13] Moved down to (1, 48)
+[2025-10-12 09:47:13] Moved up to (1, 47)
+[2025-10-12 09:47:13] Moved down to (1, 48)
+[2025-10-12 09:47:13] Moved up to (1, 47)
+[2025-10-12 09:47:13] Moved down to (1, 48)
+[2025-10-12 09:47:13] Moved up to (1, 47)
+[2025-10-12 09:47:13] Failed to reach goal. Path: [(1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47), (1, 48), (1, 47)]
+[2025-10-12 09:47:14] Starting test run from (38, 36)
+[2025-10-12 09:47:14] Moved down to (38, 37)
+[2025-10-12 09:47:14] Moved down to (38, 38)
+[2025-10-12 09:47:14] Moved up to (38, 37)
+[2025-10-12 09:47:15] Moved left to (37, 37)
+[2025-10-12 09:47:15] Moved up to (37, 36)
+[2025-10-12 09:47:15] Moved up to (37, 35)
+[2025-10-12 09:47:15] Moved down to (37, 36)
+[2025-10-12 09:47:15] Moved right to (38, 36)
+[2025-10-12 09:47:15] Moved up to (38, 35)
+[2025-10-12 09:47:15] Moved up to (38, 34)
+[2025-10-12 09:47:15] Moved down to (38, 35)
+[2025-10-12 09:47:15] Moved right to (39, 35)
+[2025-10-12 09:47:15] Moved left to (38, 35)
+[2025-10-12 09:47:15] Moved right to (39, 35)
+[2025-10-12 09:47:15] Moved right to (40, 35)
+[2025-10-12 09:47:15] Moved left to (39, 35)
+[2025-10-12 09:47:15] Moved left to (38, 35)
+[2025-10-12 09:47:15] Moved down to (38, 36)
+[2025-10-12 09:47:15] Moved up to (38, 35)
+[2025-10-12 09:47:15] Moved up to (38, 34)
+[2025-10-12 09:47:15] Moved down to (38, 35)
+[2025-10-12 09:47:15] Moved down to (38, 36)
+[2025-10-12 09:47:15] Moved up to (38, 35)
+[2025-10-12 09:47:16] Moved left to (37, 35)
+[2025-10-12 09:47:16] Moved left to (36, 35)
+[2025-10-12 09:47:16] Moved left to (35, 35)
+[2025-10-12 09:47:16] Moved up to (35, 34)
+[2025-10-12 09:47:16] Moved right to (36, 34)
+[2025-10-12 09:47:16] Moved right to (37, 34)
+[2025-10-12 09:47:16] Moved down to (37, 35)
+[2025-10-12 09:47:16] Moved down to (37, 36)
+[2025-10-12 09:47:16] Moved left to (36, 36)
+[2025-10-12 09:47:16] Moved up to (36, 35)
+[2025-10-12 09:47:16] Moved left to (35, 35)
+[2025-10-12 09:47:16] Moved up to (35, 34)
+[2025-10-12 09:47:16] Moved right to (36, 34)
+[2025-10-12 09:47:16] Moved right to (37, 34)
+[2025-10-12 09:47:16] Moved down to (37, 35)
+[2025-10-12 09:47:16] Moved down to (37, 36)
+[2025-10-12 09:47:16] Moved left to (36, 36)
+[2025-10-12 09:47:16] Moved up to (36, 35)
+[2025-10-12 09:47:16] Moved left to (35, 35)
+[2025-10-12 09:47:17] Moved up to (35, 34)
+[2025-10-12 09:47:17] Moved right to (36, 34)
+[2025-10-12 09:47:17] Moved right to (37, 34)
+[2025-10-12 09:47:17] Moved down to (37, 35)
+[2025-10-12 09:47:17] Moved up to (37, 34)
+[2025-10-12 09:47:17] Moved down to (37, 35)
+[2025-10-12 09:47:17] Moved up to (37, 34)
+[2025-10-12 09:47:17] Moved down to (37, 35)
+[2025-10-12 09:47:17] Moved down to (37, 36)
+[2025-10-12 09:47:17] Moved up to (37, 35)
+[2025-10-12 09:47:17] Moved left to (36, 35)
+[2025-10-12 09:47:17] Moved left to (35, 35)
+[2025-10-12 09:47:17] Moved up to (35, 34)
+[2025-10-12 09:47:17] Moved right to (36, 34)
+[2025-10-12 09:47:17] Moved right to (37, 34)
+[2025-10-12 09:47:17] Moved down to (37, 35)
+[2025-10-12 09:47:17] Moved right to (38, 35)
+[2025-10-12 09:47:17] Moved down to (38, 36)
+[2025-10-12 09:47:17] Moved right to (39, 36)
+[2025-10-12 09:47:17] Moved down to (39, 37)
+[2025-10-12 09:47:18] Moved right to (40, 37)
+[2025-10-12 09:47:18] Moved down to (40, 38)
+[2025-10-12 09:47:18] Moved up to (40, 37)
+[2025-10-12 09:47:18] Moved left to (39, 37)
+[2025-10-12 09:47:18] Moved up to (39, 36)
+[2025-10-12 09:47:18] Moved up to (39, 35)
+[2025-10-12 09:47:18] Moved right to (40, 35)
+[2025-10-12 09:47:18] Moved right to (41, 35)
+[2025-10-12 09:47:18] Moved right to (42, 35)
+[2025-10-12 09:47:18] Moved right to (43, 35)
+[2025-10-12 09:47:18] Moved up to (43, 34)
+[2025-10-12 09:47:18] Moved up to (43, 33)
+[2025-10-12 09:47:18] Moved right to (44, 33)
+[2025-10-12 09:47:18] Moved right to (45, 33)
+[2025-10-12 09:47:18] Moved down to (45, 34)
+[2025-10-12 09:47:18] Moved up to (45, 33)
+[2025-10-12 09:47:18] Moved right to (46, 33)
+[2025-10-12 09:47:18] Moved up to (46, 32)
+[2025-10-12 09:47:18] Moved left to (45, 32)
+[2025-10-12 09:47:19] Moved left to (44, 32)
+[2025-10-12 09:47:19] Moved up to (44, 31)
+[2025-10-12 09:47:19] Moved down to (44, 32)
+[2025-10-12 09:47:19] Moved down to (44, 33)
+[2025-10-12 09:47:19] Moved left to (43, 33)
+[2025-10-12 09:47:19] Moved up to (43, 32)
+[2025-10-12 09:47:19] Moved down to (43, 33)
+[2025-10-12 09:47:19] Moved down to (43, 34)
+[2025-10-12 09:47:19] Moved left to (42, 34)
+[2025-10-12 09:47:19] Moved down to (42, 35)
+[2025-10-12 09:47:19] Moved down to (42, 36)
+[2025-10-12 09:47:19] Moved up to (42, 35)
+[2025-10-12 09:47:19] Moved right to (43, 35)
+[2025-10-12 09:47:19] Moved right to (44, 35)
+[2025-10-12 09:47:19] Moved right to (45, 35)
+[2025-10-12 09:47:19] Moved down to (45, 36)
+[2025-10-12 09:47:19] Moved up to (45, 35)
+[2025-10-12 09:47:19] Moved down to (45, 36)
+[2025-10-12 09:47:19] Moved left to (44, 36)
+[2025-10-12 09:47:19] Failed to reach goal. Path: [(38, 36), (38, 37), (38, 38), (38, 37), (37, 37), (37, 36), (37, 35), (37, 36), (38, 36), (38, 35), (38, 34), (38, 35), (39, 35), (38, 35), (39, 35), (40, 35), (39, 35), (38, 35), (38, 36), (38, 35), (38, 34), (38, 35), (38, 36), (38, 35), (37, 35), (36, 35), (35, 35), (35, 34), (36, 34), (37, 34), (37, 35), (37, 36), (36, 36), (36, 35), (35, 35), (35, 34), (36, 34), (37, 34), (37, 35), (37, 36), (36, 36), (36, 35), (35, 35), (35, 34), (36, 34), (37, 34), (37, 35), (37, 34), (37, 35), (37, 34), (37, 35), (37, 36), (37, 35), (36, 35), (35, 35), (35, 34), (36, 34), (37, 34), (37, 35), (38, 35), (38, 36), (39, 36), (39, 37), (40, 37), (40, 38), (40, 37), (39, 37), (39, 36), (39, 35), (40, 35), (41, 35), (42, 35), (43, 35), (43, 34), (43, 33), (44, 33), (45, 33), (45, 34), (45, 33), (46, 33), (46, 32), (45, 32), (44, 32), (44, 31), (44, 32), (44, 33), (43, 33), (43, 32), (43, 33), (43, 34), (42, 34), (42, 35), (42, 36), (42, 35), (43, 35), (44, 35), (45, 35), (45, 36), (45, 35), (45, 36), (44, 36)]
+[2025-10-12 09:47:20] Starting test run from (43, 0)
+[2025-10-12 09:47:20] Moved left to (42, 0)
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:21] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:22] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:23] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:24] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:25] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:26] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:26] Bumped into wall at (42, 0) trying to go up
+[2025-10-12 09:47:26] Failed to reach goal. Path: [(43, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0), (42, 0)]
+[2025-10-12 09:47:27] Starting test run from (13, 13)
+[2025-10-12 09:47:27] Moved right to (14, 13)
+[2025-10-12 09:47:27] Moved right to (15, 13)
+[2025-10-12 09:47:27] Moved down to (15, 14)
+[2025-10-12 09:47:27] Moved down to (15, 15)
+[2025-10-12 09:47:27] Moved down to (15, 16)
+[2025-10-12 09:47:27] Moved right to (16, 16)
+[2025-10-12 09:47:27] Moved left to (15, 16)
+[2025-10-12 09:47:27] Moved right to (16, 16)
+[2025-10-12 09:47:27] Moved left to (15, 16)
+[2025-10-12 09:47:27] Moved right to (16, 16)
+[2025-10-12 09:47:27] Moved left to (15, 16)
+[2025-10-12 09:47:27] Moved right to (16, 16)
+[2025-10-12 09:47:27] Moved left to (15, 16)
+[2025-10-12 09:47:27] Moved right to (16, 16)
+[2025-10-12 09:47:27] Moved left to (15, 16)
+[2025-10-12 09:47:27] Moved right to (16, 16)
+[2025-10-12 09:47:27] Moved left to (15, 16)
+[2025-10-12 09:47:27] Moved right to (16, 16)
+[2025-10-12 09:47:28] Moved left to (15, 16)
+[2025-10-12 09:47:28] Moved right to (16, 16)
+[2025-10-12 09:47:28] Moved left to (15, 16)
+[2025-10-12 09:47:28] Moved right to (16, 16)
+[2025-10-12 09:47:28] Moved left to (15, 16)
+[2025-10-12 09:47:28] Moved right to (16, 16)
+[2025-10-12 09:47:28] Moved left to (15, 16)
+[2025-10-12 09:47:28] Moved right to (16, 16)
+[2025-10-12 09:47:28] Moved left to (15, 16)
+[2025-10-12 09:47:28] Moved right to (16, 16)
+[2025-10-12 09:47:28] Moved left to (15, 16)
+[2025-10-12 09:47:28] Moved right to (16, 16)
+[2025-10-12 09:47:28] Moved left to (15, 16)
+[2025-10-12 09:47:28] Moved right to (16, 16)
+[2025-10-12 09:47:28] Moved left to (15, 16)
+[2025-10-12 09:47:28] Moved right to (16, 16)
+[2025-10-12 09:47:28] Moved left to (15, 16)
+[2025-10-12 09:47:28] Moved right to (16, 16)
+[2025-10-12 09:47:28] Moved left to (15, 16)
+[2025-10-12 09:47:29] Moved right to (16, 16)
+[2025-10-12 09:47:29] Moved left to (15, 16)
+[2025-10-12 09:47:29] Moved right to (16, 16)
+[2025-10-12 09:47:29] Moved left to (15, 16)
+[2025-10-12 09:47:29] Moved right to (16, 16)
+[2025-10-12 09:47:29] Moved left to (15, 16)
+[2025-10-12 09:47:29] Moved right to (16, 16)
+[2025-10-12 09:47:29] Moved left to (15, 16)
+[2025-10-12 09:47:29] Moved right to (16, 16)
+[2025-10-12 09:47:29] Moved left to (15, 16)
+[2025-10-12 09:47:29] Moved right to (16, 16)
+[2025-10-12 09:47:29] Moved left to (15, 16)
+[2025-10-12 09:47:29] Moved right to (16, 16)
+[2025-10-12 09:47:29] Moved left to (15, 16)
+[2025-10-12 09:47:29] Moved right to (16, 16)
+[2025-10-12 09:47:29] Moved left to (15, 16)
+[2025-10-12 09:47:29] Moved right to (16, 16)
+[2025-10-12 09:47:29] Moved left to (15, 16)
+[2025-10-12 09:47:29] Moved right to (16, 16)
+[2025-10-12 09:47:29] Moved left to (15, 16)
+[2025-10-12 09:47:30] Moved right to (16, 16)
+[2025-10-12 09:47:30] Moved left to (15, 16)
+[2025-10-12 09:47:30] Moved right to (16, 16)
+[2025-10-12 09:47:30] Moved left to (15, 16)
+[2025-10-12 09:47:30] Moved right to (16, 16)
+[2025-10-12 09:47:30] Moved left to (15, 16)
+[2025-10-12 09:47:30] Moved right to (16, 16)
+[2025-10-12 09:47:30] Moved left to (15, 16)
+[2025-10-12 09:47:30] Moved right to (16, 16)
+[2025-10-12 09:47:30] Moved left to (15, 16)
+[2025-10-12 09:47:30] Moved right to (16, 16)
+[2025-10-12 09:47:30] Moved left to (15, 16)
+[2025-10-12 09:47:30] Moved right to (16, 16)
+[2025-10-12 09:47:30] Moved left to (15, 16)
+[2025-10-12 09:47:30] Moved right to (16, 16)
+[2025-10-12 09:47:30] Moved left to (15, 16)
+[2025-10-12 09:47:30] Moved right to (16, 16)
+[2025-10-12 09:47:30] Moved left to (15, 16)
+[2025-10-12 09:47:30] Moved right to (16, 16)
+[2025-10-12 09:47:31] Moved left to (15, 16)
+[2025-10-12 09:47:31] Moved right to (16, 16)
+[2025-10-12 09:47:31] Moved left to (15, 16)
+[2025-10-12 09:47:31] Moved right to (16, 16)
+[2025-10-12 09:47:31] Moved left to (15, 16)
+[2025-10-12 09:47:31] Moved right to (16, 16)
+[2025-10-12 09:47:31] Moved left to (15, 16)
+[2025-10-12 09:47:31] Moved right to (16, 16)
+[2025-10-12 09:47:31] Moved left to (15, 16)
+[2025-10-12 09:47:31] Moved right to (16, 16)
+[2025-10-12 09:47:31] Moved left to (15, 16)
+[2025-10-12 09:47:31] Moved right to (16, 16)
+[2025-10-12 09:47:31] Moved left to (15, 16)
+[2025-10-12 09:47:31] Moved right to (16, 16)
+[2025-10-12 09:47:31] Moved left to (15, 16)
+[2025-10-12 09:47:31] Moved right to (16, 16)
+[2025-10-12 09:47:31] Moved left to (15, 16)
+[2025-10-12 09:47:31] Moved right to (16, 16)
+[2025-10-12 09:47:31] Moved left to (15, 16)
+[2025-10-12 09:47:31] Moved right to (16, 16)
+[2025-10-12 09:47:32] Moved left to (15, 16)
+[2025-10-12 09:47:32] Moved right to (16, 16)
+[2025-10-12 09:47:32] Moved left to (15, 16)
+[2025-10-12 09:47:32] Moved right to (16, 16)
+[2025-10-12 09:47:32] Failed to reach goal. Path: [(13, 13), (14, 13), (15, 13), (15, 14), (15, 15), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16), (15, 16), (16, 16)]
+[2025-10-12 09:47:33] Starting test run from (19, 3)
+[2025-10-12 09:47:33] Moved left to (18, 3)
+[2025-10-12 09:47:33] Moved up to (18, 2)
+[2025-10-12 09:47:33] Moved right to (19, 2)
+[2025-10-12 09:47:33] Moved right to (20, 2)
+[2025-10-12 09:47:33] Moved left to (19, 2)
+[2025-10-12 09:47:33] Moved right to (20, 2)
+[2025-10-12 09:47:33] Moved left to (19, 2)
+[2025-10-12 09:47:33] Moved right to (20, 2)
+[2025-10-12 09:47:33] Moved left to (19, 2)
+[2025-10-12 09:47:33] Moved right to (20, 2)
+[2025-10-12 09:47:33] Moved left to (19, 2)
+[2025-10-12 09:47:33] Moved right to (20, 2)
+[2025-10-12 09:47:33] Moved left to (19, 2)
+[2025-10-12 09:47:33] Moved right to (20, 2)
+[2025-10-12 09:47:33] Moved left to (19, 2)
+[2025-10-12 09:47:34] Moved right to (20, 2)
+[2025-10-12 09:47:34] Moved left to (19, 2)
+[2025-10-12 09:47:34] Moved right to (20, 2)
+[2025-10-12 09:47:34] Moved left to (19, 2)
+[2025-10-12 09:47:34] Moved right to (20, 2)
+[2025-10-12 09:47:34] Moved left to (19, 2)
+[2025-10-12 09:47:34] Moved right to (20, 2)
+[2025-10-12 09:47:34] Moved left to (19, 2)
+[2025-10-12 09:47:34] Moved right to (20, 2)
+[2025-10-12 09:47:34] Moved left to (19, 2)
+[2025-10-12 09:47:34] Moved right to (20, 2)
+[2025-10-12 09:47:34] Moved left to (19, 2)
+[2025-10-12 09:47:34] Moved right to (20, 2)
+[2025-10-12 09:47:34] Moved left to (19, 2)
+[2025-10-12 09:47:34] Moved right to (20, 2)
+[2025-10-12 09:47:34] Moved left to (19, 2)
+[2025-10-12 09:47:34] Moved right to (20, 2)
+[2025-10-12 09:47:34] Moved left to (19, 2)
+[2025-10-12 09:47:34] Moved right to (20, 2)
+[2025-10-12 09:47:34] Moved left to (19, 2)
+[2025-10-12 09:47:35] Moved right to (20, 2)
+[2025-10-12 09:47:35] Moved left to (19, 2)
+[2025-10-12 09:47:35] Moved right to (20, 2)
+[2025-10-12 09:47:35] Moved left to (19, 2)
+[2025-10-12 09:47:35] Moved right to (20, 2)
+[2025-10-12 09:47:35] Moved left to (19, 2)
+[2025-10-12 09:47:35] Moved right to (20, 2)
+[2025-10-12 09:47:35] Moved left to (19, 2)
+[2025-10-12 09:47:35] Moved right to (20, 2)
+[2025-10-12 09:47:35] Moved left to (19, 2)
+[2025-10-12 09:47:35] Moved right to (20, 2)
+[2025-10-12 09:47:35] Moved left to (19, 2)
+[2025-10-12 09:47:35] Moved right to (20, 2)
+[2025-10-12 09:47:35] Moved left to (19, 2)
+[2025-10-12 09:47:35] Moved right to (20, 2)
+[2025-10-12 09:47:35] Moved left to (19, 2)
+[2025-10-12 09:47:35] Moved right to (20, 2)
+[2025-10-12 09:47:35] Moved left to (19, 2)
+[2025-10-12 09:47:35] Moved right to (20, 2)
+[2025-10-12 09:47:36] Moved left to (19, 2)
+[2025-10-12 09:47:36] Moved right to (20, 2)
+[2025-10-12 09:47:36] Moved left to (19, 2)
+[2025-10-12 09:47:36] Moved right to (20, 2)
+[2025-10-12 09:47:36] Moved left to (19, 2)
+[2025-10-12 09:47:36] Moved right to (20, 2)
+[2025-10-12 09:47:36] Moved left to (19, 2)
+[2025-10-12 09:47:36] Moved right to (20, 2)
+[2025-10-12 09:47:36] Moved left to (19, 2)
+[2025-10-12 09:47:36] Moved right to (20, 2)
+[2025-10-12 09:47:36] Moved left to (19, 2)
+[2025-10-12 09:47:36] Moved right to (20, 2)
+[2025-10-12 09:47:36] Moved left to (19, 2)
+[2025-10-12 09:47:36] Moved right to (20, 2)
+[2025-10-12 09:47:36] Moved left to (19, 2)
+[2025-10-12 09:47:36] Moved right to (20, 2)
+[2025-10-12 09:47:36] Moved left to (19, 2)
+[2025-10-12 09:47:36] Moved right to (20, 2)
+[2025-10-12 09:47:36] Moved left to (19, 2)
+[2025-10-12 09:47:36] Moved right to (20, 2)
+[2025-10-12 09:47:37] Moved left to (19, 2)
+[2025-10-12 09:47:37] Moved right to (20, 2)
+[2025-10-12 09:47:37] Moved left to (19, 2)
+[2025-10-12 09:47:37] Moved right to (20, 2)
+[2025-10-12 09:47:37] Moved left to (19, 2)
+[2025-10-12 09:47:37] Moved right to (20, 2)
+[2025-10-12 09:47:37] Moved left to (19, 2)
+[2025-10-12 09:47:37] Moved right to (20, 2)
+[2025-10-12 09:47:37] Moved left to (19, 2)
+[2025-10-12 09:47:37] Moved right to (20, 2)
+[2025-10-12 09:47:37] Moved left to (19, 2)
+[2025-10-12 09:47:37] Moved right to (20, 2)
+[2025-10-12 09:47:37] Moved left to (19, 2)
+[2025-10-12 09:47:37] Moved right to (20, 2)
+[2025-10-12 09:47:37] Moved left to (19, 2)
+[2025-10-12 09:47:37] Moved right to (20, 2)
+[2025-10-12 09:47:37] Moved left to (19, 2)
+[2025-10-12 09:47:37] Moved right to (20, 2)
+[2025-10-12 09:47:37] Moved left to (19, 2)
+[2025-10-12 09:47:38] Moved right to (20, 2)
+[2025-10-12 09:47:38] Moved left to (19, 2)
+[2025-10-12 09:47:38] Moved right to (20, 2)
+[2025-10-12 09:47:38] Moved left to (19, 2)
+[2025-10-12 09:47:38] Moved right to (20, 2)
+[2025-10-12 09:47:38] Moved left to (19, 2)
+[2025-10-12 09:47:38] Moved right to (20, 2)
+[2025-10-12 09:47:38] Failed to reach goal. Path: [(19, 3), (18, 3), (18, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2), (19, 2), (20, 2)]
+[2025-10-12 09:47:39] Starting test run from (35, 32)
+[2025-10-12 09:47:39] Moved right to (36, 32)
+[2025-10-12 09:47:39] Moved left to (35, 32)
+[2025-10-12 09:47:39] Moved right to (36, 32)
+[2025-10-12 09:47:39] Moved left to (35, 32)
+[2025-10-12 09:47:39] Moved right to (36, 32)
+[2025-10-12 09:47:39] Moved left to (35, 32)
+[2025-10-12 09:47:39] Moved right to (36, 32)
+[2025-10-12 09:47:39] Moved left to (35, 32)
+[2025-10-12 09:47:39] Moved right to (36, 32)
+[2025-10-12 09:47:39] Moved left to (35, 32)
+[2025-10-12 09:47:39] Moved right to (36, 32)
+[2025-10-12 09:47:39] Moved left to (35, 32)
+[2025-10-12 09:47:39] Moved right to (36, 32)
+[2025-10-12 09:47:40] Moved left to (35, 32)
+[2025-10-12 09:47:40] Moved right to (36, 32)
+[2025-10-12 09:47:40] Moved left to (35, 32)
+[2025-10-12 09:47:40] Moved right to (36, 32)
+[2025-10-12 09:47:40] Moved left to (35, 32)
+[2025-10-12 09:47:40] Moved right to (36, 32)
+[2025-10-12 09:47:40] Moved left to (35, 32)
+[2025-10-12 09:47:40] Moved right to (36, 32)
+[2025-10-12 09:47:40] Moved left to (35, 32)
+[2025-10-12 09:47:40] Moved right to (36, 32)
+[2025-10-12 09:47:40] Moved left to (35, 32)
+[2025-10-12 09:47:40] Moved right to (36, 32)
+[2025-10-12 09:47:40] Moved left to (35, 32)
+[2025-10-12 09:47:40] Moved right to (36, 32)
+[2025-10-12 09:47:40] Moved left to (35, 32)
+[2025-10-12 09:47:40] Moved right to (36, 32)
+[2025-10-12 09:47:40] Moved left to (35, 32)
+[2025-10-12 09:47:40] Moved right to (36, 32)
+[2025-10-12 09:47:40] Moved left to (35, 32)
+[2025-10-12 09:47:41] Moved right to (36, 32)
+[2025-10-12 09:47:41] Moved left to (35, 32)
+[2025-10-12 09:47:41] Moved right to (36, 32)
+[2025-10-12 09:47:41] Moved left to (35, 32)
+[2025-10-12 09:47:41] Moved right to (36, 32)
+[2025-10-12 09:47:41] Moved left to (35, 32)
+[2025-10-12 09:47:41] Moved right to (36, 32)
+[2025-10-12 09:47:41] Moved left to (35, 32)
+[2025-10-12 09:47:41] Moved right to (36, 32)
+[2025-10-12 09:47:41] Moved left to (35, 32)
+[2025-10-12 09:47:41] Moved right to (36, 32)
+[2025-10-12 09:47:41] Moved left to (35, 32)
+[2025-10-12 09:47:41] Moved right to (36, 32)
+[2025-10-12 09:47:41] Moved left to (35, 32)
+[2025-10-12 09:47:41] Moved right to (36, 32)
+[2025-10-12 09:47:41] Moved left to (35, 32)
+[2025-10-12 09:47:41] Moved right to (36, 32)
+[2025-10-12 09:47:41] Moved left to (35, 32)
+[2025-10-12 09:47:41] Moved right to (36, 32)
+[2025-10-12 09:47:41] Moved left to (35, 32)
+[2025-10-12 09:47:42] Moved right to (36, 32)
+[2025-10-12 09:47:42] Moved left to (35, 32)
+[2025-10-12 09:47:42] Moved right to (36, 32)
+[2025-10-12 09:47:42] Moved left to (35, 32)
+[2025-10-12 09:47:42] Moved right to (36, 32)
+[2025-10-12 09:47:42] Moved left to (35, 32)
+[2025-10-12 09:47:42] Moved right to (36, 32)
+[2025-10-12 09:47:42] Moved left to (35, 32)
+[2025-10-12 09:47:42] Moved right to (36, 32)
+[2025-10-12 09:47:42] Moved left to (35, 32)
+[2025-10-12 09:47:42] Moved right to (36, 32)
+[2025-10-12 09:47:42] Moved left to (35, 32)
+[2025-10-12 09:47:42] Moved right to (36, 32)
+[2025-10-12 09:47:42] Moved left to (35, 32)
+[2025-10-12 09:47:42] Moved right to (36, 32)
+[2025-10-12 09:47:42] Moved left to (35, 32)
+[2025-10-12 09:47:42] Moved right to (36, 32)
+[2025-10-12 09:47:42] Moved left to (35, 32)
+[2025-10-12 09:47:42] Moved right to (36, 32)
+[2025-10-12 09:47:43] Moved left to (35, 32)
+[2025-10-12 09:47:43] Moved right to (36, 32)
+[2025-10-12 09:47:43] Moved left to (35, 32)
+[2025-10-12 09:47:43] Moved right to (36, 32)
+[2025-10-12 09:47:43] Moved left to (35, 32)
+[2025-10-12 09:47:43] Moved right to (36, 32)
+[2025-10-12 09:47:43] Moved left to (35, 32)
+[2025-10-12 09:47:43] Moved right to (36, 32)
+[2025-10-12 09:47:43] Moved left to (35, 32)
+[2025-10-12 09:47:43] Moved right to (36, 32)
+[2025-10-12 09:47:43] Moved left to (35, 32)
+[2025-10-12 09:47:43] Moved right to (36, 32)
+[2025-10-12 09:47:43] Moved left to (35, 32)
+[2025-10-12 09:47:43] Moved right to (36, 32)
+[2025-10-12 09:47:43] Moved left to (35, 32)
+[2025-10-12 09:47:43] Moved right to (36, 32)
+[2025-10-12 09:47:43] Moved left to (35, 32)
+[2025-10-12 09:47:43] Moved right to (36, 32)
+[2025-10-12 09:47:43] Moved left to (35, 32)
+[2025-10-12 09:47:43] Moved right to (36, 32)
+[2025-10-12 09:47:44] Moved left to (35, 32)
+[2025-10-12 09:47:44] Moved right to (36, 32)
+[2025-10-12 09:47:44] Moved left to (35, 32)
+[2025-10-12 09:47:44] Moved right to (36, 32)
+[2025-10-12 09:47:44] Moved left to (35, 32)
+[2025-10-12 09:47:44] Moved right to (36, 32)
+[2025-10-12 09:47:44] Moved left to (35, 32)
+[2025-10-12 09:47:44] Moved right to (36, 32)
+[2025-10-12 09:47:44] Moved left to (35, 32)
+[2025-10-12 09:47:44] Failed to reach goal. Path: [(35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32), (36, 32), (35, 32)]
+[2025-10-12 09:47:45] Starting test run from (6, 12)
+[2025-10-12 09:47:45] Moved up to (6, 11)
+[2025-10-12 09:47:45] Moved left to (5, 11)
+[2025-10-12 09:47:45] Moved down to (5, 12)
+[2025-10-12 09:47:45] Moved right to (6, 12)
+[2025-10-12 09:47:45] Moved up to (6, 11)
+[2025-10-12 09:47:45] Moved left to (5, 11)
+[2025-10-12 09:47:45] Moved down to (5, 12)
+[2025-10-12 09:47:45] Moved right to (6, 12)
+[2025-10-12 09:47:45] Moved up to (6, 11)
+[2025-10-12 09:47:45] Moved left to (5, 11)
+[2025-10-12 09:47:46] Moved down to (5, 12)
+[2025-10-12 09:47:46] Moved right to (6, 12)
+[2025-10-12 09:47:46] Moved up to (6, 11)
+[2025-10-12 09:47:46] Moved left to (5, 11)
+[2025-10-12 09:47:46] Moved down to (5, 12)
+[2025-10-12 09:47:46] Moved right to (6, 12)
+[2025-10-12 09:47:46] Moved up to (6, 11)
+[2025-10-12 09:47:46] Moved left to (5, 11)
+[2025-10-12 09:47:46] Moved down to (5, 12)
+[2025-10-12 09:47:46] Moved right to (6, 12)
+[2025-10-12 09:47:46] Moved up to (6, 11)
+[2025-10-12 09:47:46] Moved left to (5, 11)
+[2025-10-12 09:47:46] Moved down to (5, 12)
+[2025-10-12 09:47:46] Moved right to (6, 12)
+[2025-10-12 09:47:46] Moved up to (6, 11)
+[2025-10-12 09:47:46] Moved left to (5, 11)
+[2025-10-12 09:47:46] Moved down to (5, 12)
+[2025-10-12 09:47:46] Moved right to (6, 12)
+[2025-10-12 09:47:46] Moved up to (6, 11)
+[2025-10-12 09:47:46] Moved left to (5, 11)
+[2025-10-12 09:47:47] Moved down to (5, 12)
+[2025-10-12 09:47:47] Moved right to (6, 12)
+[2025-10-12 09:47:47] Moved up to (6, 11)
+[2025-10-12 09:47:47] Moved left to (5, 11)
+[2025-10-12 09:47:47] Moved down to (5, 12)
+[2025-10-12 09:47:47] Moved right to (6, 12)
+[2025-10-12 09:47:47] Moved up to (6, 11)
+[2025-10-12 09:47:47] Moved left to (5, 11)
+[2025-10-12 09:47:47] Moved down to (5, 12)
+[2025-10-12 09:47:47] Moved right to (6, 12)
+[2025-10-12 09:47:47] Moved up to (6, 11)
+[2025-10-12 09:47:47] Moved left to (5, 11)
+[2025-10-12 09:47:47] Moved down to (5, 12)
+[2025-10-12 09:47:47] Moved right to (6, 12)
+[2025-10-12 09:47:47] Moved up to (6, 11)
+[2025-10-12 09:47:47] Moved left to (5, 11)
+[2025-10-12 09:47:47] Moved down to (5, 12)
+[2025-10-12 09:47:47] Moved right to (6, 12)
+[2025-10-12 09:47:47] Moved up to (6, 11)
+[2025-10-12 09:47:48] Moved left to (5, 11)
+[2025-10-12 09:47:48] Moved down to (5, 12)
+[2025-10-12 09:47:48] Moved right to (6, 12)
+[2025-10-12 09:47:48] Moved up to (6, 11)
+[2025-10-12 09:47:48] Moved left to (5, 11)
+[2025-10-12 09:47:48] Moved down to (5, 12)
+[2025-10-12 09:47:48] Moved right to (6, 12)
+[2025-10-12 09:47:48] Moved up to (6, 11)
+[2025-10-12 09:47:48] Moved left to (5, 11)
+[2025-10-12 09:47:48] Moved down to (5, 12)
+[2025-10-12 09:47:48] Moved right to (6, 12)
+[2025-10-12 09:47:48] Moved up to (6, 11)
+[2025-10-12 09:47:48] Moved left to (5, 11)
+[2025-10-12 09:47:48] Moved down to (5, 12)
+[2025-10-12 09:47:48] Moved right to (6, 12)
+[2025-10-12 09:47:48] Moved up to (6, 11)
+[2025-10-12 09:47:48] Moved left to (5, 11)
+[2025-10-12 09:47:48] Moved down to (5, 12)
+[2025-10-12 09:47:48] Moved right to (6, 12)
+[2025-10-12 09:47:48] Moved up to (6, 11)
+[2025-10-12 09:47:49] Moved left to (5, 11)
+[2025-10-12 09:47:49] Moved down to (5, 12)
+[2025-10-12 09:47:49] Moved right to (6, 12)
+[2025-10-12 09:47:49] Moved up to (6, 11)
+[2025-10-12 09:47:49] Moved left to (5, 11)
+[2025-10-12 09:47:49] Moved down to (5, 12)
+[2025-10-12 09:47:49] Moved right to (6, 12)
+[2025-10-12 09:47:49] Moved up to (6, 11)
+[2025-10-12 09:47:49] Moved left to (5, 11)
+[2025-10-12 09:47:49] Moved down to (5, 12)
+[2025-10-12 09:47:49] Moved right to (6, 12)
+[2025-10-12 09:47:49] Moved up to (6, 11)
+[2025-10-12 09:47:49] Moved left to (5, 11)
+[2025-10-12 09:47:49] Moved down to (5, 12)
+[2025-10-12 09:47:49] Moved right to (6, 12)
+[2025-10-12 09:47:49] Moved up to (6, 11)
+[2025-10-12 09:47:49] Moved left to (5, 11)
+[2025-10-12 09:47:49] Moved down to (5, 12)
+[2025-10-12 09:47:49] Moved right to (6, 12)
+[2025-10-12 09:47:50] Moved up to (6, 11)
+[2025-10-12 09:47:50] Moved left to (5, 11)
+[2025-10-12 09:47:50] Moved down to (5, 12)
+[2025-10-12 09:47:50] Moved right to (6, 12)
+[2025-10-12 09:47:50] Moved up to (6, 11)
+[2025-10-12 09:47:50] Moved left to (5, 11)
+[2025-10-12 09:47:50] Moved down to (5, 12)
+[2025-10-12 09:47:50] Moved right to (6, 12)
+[2025-10-12 09:47:50] Moved up to (6, 11)
+[2025-10-12 09:47:50] Moved left to (5, 11)
+[2025-10-12 09:47:50] Moved down to (5, 12)
+[2025-10-12 09:47:50] Moved right to (6, 12)
+[2025-10-12 09:47:50] Failed to reach goal. Path: [(6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12), (6, 11), (5, 11), (5, 12), (6, 12)]
+[2025-10-12 09:47:51] Starting test run from (39, 27)
+[2025-10-12 09:47:51] Moved up to (39, 26)
+[2025-10-12 09:47:51] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:51] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:51] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:51] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:51] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:51] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:51] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:52] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:53] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:54] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:55] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:56] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:56] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:56] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:56] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:56] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:56] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:56] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:56] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:56] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:56] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:56] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:56] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:56] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:56] Bumped into wall at (39, 26) trying to go right
+[2025-10-12 09:47:56] Failed to reach goal. Path: [(39, 27), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26), (39, 26)]
+[2025-10-12 09:47:57] Starting test run from (49, 25)
+[2025-10-12 09:47:57] Moved down to (49, 26)
+[2025-10-12 09:47:57] Moved down to (49, 27)
+[2025-10-12 09:47:57] Moved left to (48, 27)
+[2025-10-12 09:47:57] Moved right to (49, 27)
+[2025-10-12 09:47:57] Moved up to (49, 26)
+[2025-10-12 09:47:58] Moved down to (49, 27)
+[2025-10-12 09:47:58] Bumped into wall at (49, 27) trying to go right
+[2025-10-12 09:47:58] Moved down to (49, 28)
+[2025-10-12 09:47:58] Moved up to (49, 27)
+[2025-10-12 09:47:58] Moved down to (49, 28)
+[2025-10-12 09:47:58] Moved left to (48, 28)
+[2025-10-12 09:47:58] Moved down to (48, 29)
+[2025-10-12 09:47:58] Moved down to (48, 30)
+[2025-10-12 09:47:58] Moved down to (48, 31)
+[2025-10-12 09:47:58] Moved up to (48, 30)
+[2025-10-12 09:47:58] Moved up to (48, 29)
+[2025-10-12 09:47:58] Moved up to (48, 28)
+[2025-10-12 09:47:58] Moved right to (49, 28)
+[2025-10-12 09:47:58] Moved left to (48, 28)
+[2025-10-12 09:47:58] Moved left to (47, 28)
+[2025-10-12 09:47:58] Moved right to (48, 28)
+[2025-10-12 09:47:58] Moved left to (47, 28)
+[2025-10-12 09:47:58] Moved left to (46, 28)
+[2025-10-12 09:47:58] Moved right to (47, 28)
+[2025-10-12 09:47:58] Bumped into wall at (47, 28) trying to go up
+[2025-10-12 09:47:59] Bumped into wall at (47, 28) trying to go up
+[2025-10-12 09:47:59] Moved down to (47, 29)
+[2025-10-12 09:47:59] Moved left to (46, 29)
+[2025-10-12 09:47:59] Moved left to (45, 29)
+[2025-10-12 09:47:59] Moved up to (45, 28)
+[2025-10-12 09:47:59] Moved down to (45, 29)
+[2025-10-12 09:47:59] Moved down to (45, 30)
+[2025-10-12 09:47:59] Moved left to (44, 30)
+[2025-10-12 09:47:59] Moved right to (45, 30)
+[2025-10-12 09:47:59] Moved down to (45, 31)
+[2025-10-12 09:47:59] Moved left to (44, 31)
+[2025-10-12 09:47:59] Moved left to (43, 31)
+[2025-10-12 09:47:59] Moved right to (44, 31)
+[2025-10-12 09:47:59] Moved right to (45, 31)
+[2025-10-12 09:47:59] Moved right to (46, 31)
+[2025-10-12 09:47:59] Moved left to (45, 31)
+[2025-10-12 09:47:59] Moved left to (44, 31)
+[2025-10-12 09:47:59] Moved right to (45, 31)
+[2025-10-12 09:47:59] Moved left to (44, 31)
+[2025-10-12 09:47:59] Moved left to (43, 31)
+[2025-10-12 09:48:00] Moved left to (42, 31)
+[2025-10-12 09:48:00] Moved down to (42, 32)
+[2025-10-12 09:48:00] Moved up to (42, 31)
+[2025-10-12 09:48:00] Moved right to (43, 31)
+[2025-10-12 09:48:00] Moved right to (44, 31)
+[2025-10-12 09:48:00] Moved left to (43, 31)
+[2025-10-12 09:48:00] Moved down to (43, 32)
+[2025-10-12 09:48:00] Moved left to (42, 32)
+[2025-10-12 09:48:00] Moved up to (42, 31)
+[2025-10-12 09:48:00] Moved up to (42, 30)
+[2025-10-12 09:48:00] Moved down to (42, 31)
+[2025-10-12 09:48:00] Moved up to (42, 30)
+[2025-10-12 09:48:00] Moved down to (42, 31)
+[2025-10-12 09:48:00] Moved up to (42, 30)
+[2025-10-12 09:48:00] Moved down to (42, 31)
+[2025-10-12 09:48:00] Moved right to (43, 31)
+[2025-10-12 09:48:00] Moved down to (43, 32)
+[2025-10-12 09:48:00] Moved right to (44, 32)
+[2025-10-12 09:48:00] Moved down to (44, 33)
+[2025-10-12 09:48:01] Moved right to (45, 33)
+[2025-10-12 09:48:01] Moved up to (45, 32)
+[2025-10-12 09:48:01] Moved right to (46, 32)
+[2025-10-12 09:48:01] Moved left to (45, 32)
+[2025-10-12 09:48:01] Moved left to (44, 32)
+[2025-10-12 09:48:01] Moved left to (43, 32)
+[2025-10-12 09:48:01] Moved right to (44, 32)
+[2025-10-12 09:48:01] Moved up to (44, 31)
+[2025-10-12 09:48:01] Moved up to (44, 30)
+[2025-10-12 09:48:01] Moved up to (44, 29)
+[2025-10-12 09:48:01] Moved right to (45, 29)
+[2025-10-12 09:48:01] Moved left to (44, 29)
+[2025-10-12 09:48:01] Moved right to (45, 29)
+[2025-10-12 09:48:01] Moved left to (44, 29)
+[2025-10-12 09:48:01] Moved left to (43, 29)
+[2025-10-12 09:48:01] Moved down to (43, 30)
+[2025-10-12 09:48:01] Moved down to (43, 31)
+[2025-10-12 09:48:01] Moved down to (43, 32)
+[2025-10-12 09:48:01] Moved down to (43, 33)
+[2025-10-12 09:48:02] Moved up to (43, 32)
+[2025-10-12 09:48:02] Moved up to (43, 31)
+[2025-10-12 09:48:02] Moved right to (44, 31)
+[2025-10-12 09:48:02] Moved down to (44, 32)
+[2025-10-12 09:48:02] Moved left to (43, 32)
+[2025-10-12 09:48:02] Moved up to (43, 31)
+[2025-10-12 09:48:02] Moved up to (43, 30)
+[2025-10-12 09:48:02] Moved right to (44, 30)
+[2025-10-12 09:48:02] Moved down to (44, 31)
+[2025-10-12 09:48:02] Moved up to (44, 30)
+[2025-10-12 09:48:02] Moved down to (44, 31)
+[2025-10-12 09:48:02] Moved right to (45, 31)
+[2025-10-12 09:48:02] Moved up to (45, 30)
+[2025-10-12 09:48:02] Moved left to (44, 30)
+[2025-10-12 09:48:02] Moved down to (44, 31)
+[2025-10-12 09:48:02] Moved left to (43, 31)
+[2025-10-12 09:48:02] Moved right to (44, 31)
+[2025-10-12 09:48:02] Failed to reach goal. Path: [(49, 25), (49, 26), (49, 27), (48, 27), (49, 27), (49, 26), (49, 27), (49, 27), (49, 28), (49, 27), (49, 28), (48, 28), (48, 29), (48, 30), (48, 31), (48, 30), (48, 29), (48, 28), (49, 28), (48, 28), (47, 28), (48, 28), (47, 28), (46, 28), (47, 28), (47, 28), (47, 28), (47, 29), (46, 29), (45, 29), (45, 28), (45, 29), (45, 30), (44, 30), (45, 30), (45, 31), (44, 31), (43, 31), (44, 31), (45, 31), (46, 31), (45, 31), (44, 31), (45, 31), (44, 31), (43, 31), (42, 31), (42, 32), (42, 31), (43, 31), (44, 31), (43, 31), (43, 32), (42, 32), (42, 31), (42, 30), (42, 31), (42, 30), (42, 31), (42, 30), (42, 31), (43, 31), (43, 32), (44, 32), (44, 33), (45, 33), (45, 32), (46, 32), (45, 32), (44, 32), (43, 32), (44, 32), (44, 31), (44, 30), (44, 29), (45, 29), (44, 29), (45, 29), (44, 29), (43, 29), (43, 30), (43, 31), (43, 32), (43, 33), (43, 32), (43, 31), (44, 31), (44, 32), (43, 32), (43, 31), (43, 30), (44, 30), (44, 31), (44, 30), (44, 31), (45, 31), (45, 30), (44, 30), (44, 31), (43, 31), (44, 31)]
+[2025-10-12 09:48:03] Starting test run from (46, 49)
+[2025-10-12 09:48:03] Moved left to (45, 49)
+[2025-10-12 09:48:03] Moved left to (44, 49)
+[2025-10-12 09:48:03] Bumped into wall at (44, 49) trying to go down
+[2025-10-12 09:48:04] Moved right to (45, 49)
+[2025-10-12 09:48:04] Bumped into wall at (45, 49) trying to go down
+[2025-10-12 09:48:04] Moved up to (45, 48)
+[2025-10-12 09:48:04] Moved right to (46, 48)
+[2025-10-12 09:48:04] Moved left to (45, 48)
+[2025-10-12 09:48:04] Moved up to (45, 47)
+[2025-10-12 09:48:04] Moved right to (46, 47)
+[2025-10-12 09:48:04] Moved left to (45, 47)
+[2025-10-12 09:48:04] Bumped into wall at (45, 47) trying to go left
+[2025-10-12 09:48:04] Bumped into wall at (45, 47) trying to go left
+[2025-10-12 09:48:04] Moved up to (45, 46)
+[2025-10-12 09:48:04] Moved up to (45, 45)
+[2025-10-12 09:48:04] Moved right to (46, 45)
+[2025-10-12 09:48:04] Moved down to (46, 46)
+[2025-10-12 09:48:04] Moved left to (45, 46)
+[2025-10-12 09:48:04] Moved right to (46, 46)
+[2025-10-12 09:48:04] Moved left to (45, 46)
+[2025-10-12 09:48:04] Moved left to (44, 46)
+[2025-10-12 09:48:04] Moved up to (44, 45)
+[2025-10-12 09:48:05] Moved up to (44, 44)
+[2025-10-12 09:48:05] Moved right to (45, 44)
+[2025-10-12 09:48:05] Moved left to (44, 44)
+[2025-10-12 09:48:05] Moved left to (43, 44)
+[2025-10-12 09:48:05] Moved right to (44, 44)
+[2025-10-12 09:48:05] Moved left to (43, 44)
+[2025-10-12 09:48:05] Moved right to (44, 44)
+[2025-10-12 09:48:05] Moved left to (43, 44)
+[2025-10-12 09:48:05] Moved right to (44, 44)
+[2025-10-12 09:48:05] Moved right to (45, 44)
+[2025-10-12 09:48:05] Moved left to (44, 44)
+[2025-10-12 09:48:05] Moved up to (44, 43)
+[2025-10-12 09:48:05] Moved up to (44, 42)
+[2025-10-12 09:48:05] Moved up to (44, 41)
+[2025-10-12 09:48:05] Moved down to (44, 42)
+[2025-10-12 09:48:05] Moved up to (44, 41)
+[2025-10-12 09:48:05] Moved up to (44, 40)
+[2025-10-12 09:48:05] Moved right to (45, 40)
+[2025-10-12 09:48:05] Moved left to (44, 40)
+[2025-10-12 09:48:05] Moved down to (44, 41)
+[2025-10-12 09:48:06] Moved down to (44, 42)
+[2025-10-12 09:48:06] Moved down to (44, 43)
+[2025-10-12 09:48:06] Moved right to (45, 43)
+[2025-10-12 09:48:06] Moved down to (45, 44)
+[2025-10-12 09:48:06] Moved down to (45, 45)
+[2025-10-12 09:48:06] Moved left to (44, 45)
+[2025-10-12 09:48:06] Moved up to (44, 44)
+[2025-10-12 09:48:06] Moved left to (43, 44)
+[2025-10-12 09:48:06] Moved right to (44, 44)
+[2025-10-12 09:48:06] Moved left to (43, 44)
+[2025-10-12 09:48:06] Moved right to (44, 44)
+[2025-10-12 09:48:06] Moved right to (45, 44)
+[2025-10-12 09:48:06] Moved up to (45, 43)
+[2025-10-12 09:48:06] Moved right to (46, 43)
+[2025-10-12 09:48:06] Moved left to (45, 43)
+[2025-10-12 09:48:06] Moved right to (46, 43)
+[2025-10-12 09:48:06] Moved down to (46, 44)
+[2025-10-12 09:48:06] Moved right to (47, 44)
+[2025-10-12 09:48:06] Moved right to (48, 44)
+[2025-10-12 09:48:07] Moved down to (48, 45)
+[2025-10-12 09:48:07] Moved up to (48, 44)
+[2025-10-12 09:48:07] Moved down to (48, 45)
+[2025-10-12 09:48:07] Moved up to (48, 44)
+[2025-10-12 09:48:07] Moved up to (48, 43)
+[2025-10-12 09:48:07] Moved right to (49, 43)
+[2025-10-12 09:48:07] Moved down to (49, 44)
+[2025-10-12 09:48:07] Moved up to (49, 43)
+[2025-10-12 09:48:07] Bumped into wall at (49, 43) trying to go right
+[2025-10-12 09:48:07] Moved up to (49, 42)
+[2025-10-12 09:48:07] Moved down to (49, 43)
+[2025-10-12 09:48:07] Bumped into wall at (49, 43) trying to go right
+[2025-10-12 09:48:07] Moved up to (49, 42)
+[2025-10-12 09:48:07] Moved left to (48, 42)
+[2025-10-12 09:48:07] Moved left to (47, 42)
+[2025-10-12 09:48:07] Moved up to (47, 41)
+[2025-10-12 09:48:07] Moved up to (47, 40)
+[2025-10-12 09:48:07] Moved down to (47, 41)
+[2025-10-12 09:48:07] Moved down to (47, 42)
+[2025-10-12 09:48:07] Moved left to (46, 42)
+[2025-10-12 09:48:08] Moved right to (47, 42)
+[2025-10-12 09:48:08] Moved down to (47, 43)
+[2025-10-12 09:48:08] Moved up to (47, 42)
+[2025-10-12 09:48:08] Moved down to (47, 43)
+[2025-10-12 09:48:08] Moved down to (47, 44)
+[2025-10-12 09:48:08] Moved up to (47, 43)
+[2025-10-12 09:48:08] Moved right to (48, 43)
+[2025-10-12 09:48:08] Moved up to (48, 42)
+[2025-10-12 09:48:08] Moved down to (48, 43)
+[2025-10-12 09:48:08] Moved down to (48, 44)
+[2025-10-12 09:48:08] Moved down to (48, 45)
+[2025-10-12 09:48:08] Bumped into wall at (48, 45) trying to go down
+[2025-10-12 09:48:08] Moved right to (49, 45)
+[2025-10-12 09:48:08] Moved left to (48, 45)
+[2025-10-12 09:48:08] Bumped into wall at (48, 45) trying to go down
+[2025-10-12 09:48:08] Moved left to (47, 45)
+[2025-10-12 09:48:08] Moved right to (48, 45)
+[2025-10-12 09:48:08] Moved left to (47, 45)
+[2025-10-12 09:48:08] Moved up to (47, 44)
+[2025-10-12 09:48:09] Failed to reach goal. Path: [(46, 49), (45, 49), (44, 49), (44, 49), (45, 49), (45, 49), (45, 48), (46, 48), (45, 48), (45, 47), (46, 47), (45, 47), (45, 47), (45, 47), (45, 46), (45, 45), (46, 45), (46, 46), (45, 46), (46, 46), (45, 46), (44, 46), (44, 45), (44, 44), (45, 44), (44, 44), (43, 44), (44, 44), (43, 44), (44, 44), (43, 44), (44, 44), (45, 44), (44, 44), (44, 43), (44, 42), (44, 41), (44, 42), (44, 41), (44, 40), (45, 40), (44, 40), (44, 41), (44, 42), (44, 43), (45, 43), (45, 44), (45, 45), (44, 45), (44, 44), (43, 44), (44, 44), (43, 44), (44, 44), (45, 44), (45, 43), (46, 43), (45, 43), (46, 43), (46, 44), (47, 44), (48, 44), (48, 45), (48, 44), (48, 45), (48, 44), (48, 43), (49, 43), (49, 44), (49, 43), (49, 43), (49, 42), (49, 43), (49, 43), (49, 42), (48, 42), (47, 42), (47, 41), (47, 40), (47, 41), (47, 42), (46, 42), (47, 42), (47, 43), (47, 42), (47, 43), (47, 44), (47, 43), (48, 43), (48, 42), (48, 43), (48, 44), (48, 45), (48, 45), (49, 45), (48, 45), (48, 45), (47, 45), (48, 45), (47, 45), (47, 44)]
+[2025-10-12 09:48:10] Starting test run from (38, 29)
+[2025-10-12 09:48:10] Moved down to (38, 30)
+[2025-10-12 09:48:10] Moved right to (39, 30)
+[2025-10-12 09:48:10] Moved down to (39, 31)
+[2025-10-12 09:48:10] Moved down to (39, 32)
+[2025-10-12 09:48:10] Moved right to (40, 32)
+[2025-10-12 09:48:10] Moved down to (40, 33)
+[2025-10-12 09:48:10] Moved left to (39, 33)
+[2025-10-12 09:48:10] Moved down to (39, 34)
+[2025-10-12 09:48:10] Moved right to (40, 34)
+[2025-10-12 09:48:10] Moved right to (41, 34)
+[2025-10-12 09:48:10] Moved right to (42, 34)
+[2025-10-12 09:48:10] Moved left to (41, 34)
+[2025-10-12 09:48:10] Moved left to (40, 34)
+[2025-10-12 09:48:10] Moved left to (39, 34)
+[2025-10-12 09:48:10] Moved left to (38, 34)
+[2025-10-12 09:48:10] Moved down to (38, 35)
+[2025-10-12 09:48:10] Moved right to (39, 35)
+[2025-10-12 09:48:10] Moved left to (38, 35)
+[2025-10-12 09:48:10] Moved left to (37, 35)
+[2025-10-12 09:48:10] Moved down to (37, 36)
+[2025-10-12 09:48:11] Moved down to (37, 37)
+[2025-10-12 09:48:11] Moved left to (36, 37)
+[2025-10-12 09:48:11] Moved right to (37, 37)
+[2025-10-12 09:48:11] Moved down to (37, 38)
+[2025-10-12 09:48:11] Moved down to (37, 39)
+[2025-10-12 09:48:11] Moved left to (36, 39)
+[2025-10-12 09:48:11] Moved right to (37, 39)
+[2025-10-12 09:48:11] Moved down to (37, 40)
+[2025-10-12 09:48:11] Moved up to (37, 39)
+[2025-10-12 09:48:11] Moved right to (38, 39)
+[2025-10-12 09:48:11] Moved down to (38, 40)
+[2025-10-12 09:48:11] Moved right to (39, 40)
+[2025-10-12 09:48:11] Bumped into wall at (39, 40) trying to go right
+[2025-10-12 09:48:11] Bumped into wall at (39, 40) trying to go right
+[2025-10-12 09:48:11] Bumped into wall at (39, 40) trying to go right
+[2025-10-12 09:48:11] Moved left to (38, 40)
+[2025-10-12 09:48:11] Moved right to (39, 40)
+[2025-10-12 09:48:11] Bumped into wall at (39, 40) trying to go right
+[2025-10-12 09:48:11] Moved left to (38, 40)
+[2025-10-12 09:48:12] Moved right to (39, 40)
+[2025-10-12 09:48:12] Moved up to (39, 39)
+[2025-10-12 09:48:12] Moved down to (39, 40)
+[2025-10-12 09:48:12] Moved left to (38, 40)
+[2025-10-12 09:48:12] Moved left to (37, 40)
+[2025-10-12 09:48:12] Moved right to (38, 40)
+[2025-10-12 09:48:12] Moved left to (37, 40)
+[2025-10-12 09:48:12] Moved left to (36, 40)
+[2025-10-12 09:48:12] Moved up to (36, 39)
+[2025-10-12 09:48:12] Moved left to (35, 39)
+[2025-10-12 09:48:12] Moved down to (35, 40)
+[2025-10-12 09:48:12] Moved left to (34, 40)
+[2025-10-12 09:48:12] Moved up to (34, 39)
+[2025-10-12 09:48:12] Moved left to (33, 39)
+[2025-10-12 09:48:12] Moved down to (33, 40)
+[2025-10-12 09:48:12] Bumped into wall at (33, 40) trying to go down
+[2025-10-12 09:48:12] Moved up to (33, 39)
+[2025-10-12 09:48:12] Moved down to (33, 40)
+[2025-10-12 09:48:12] Moved up to (33, 39)
+[2025-10-12 09:48:12] Moved down to (33, 40)
+[2025-10-12 09:48:13] Moved up to (33, 39)
+[2025-10-12 09:48:13] Moved down to (33, 40)
+[2025-10-12 09:48:13] Bumped into wall at (33, 40) trying to go down
+[2025-10-12 09:48:13] Moved left to (32, 40)
+[2025-10-12 09:48:13] Moved up to (32, 39)
+[2025-10-12 09:48:13] Moved down to (32, 40)
+[2025-10-12 09:48:13] Moved left to (31, 40)
+[2025-10-12 09:48:13] Moved left to (30, 40)
+[2025-10-12 09:48:13] Moved up to (30, 39)
+[2025-10-12 09:48:13] Moved right to (31, 39)
+[2025-10-12 09:48:13] Moved right to (32, 39)
+[2025-10-12 09:48:13] Moved down to (32, 40)
+[2025-10-12 09:48:13] Moved up to (32, 39)
+[2025-10-12 09:48:13] Moved down to (32, 40)
+[2025-10-12 09:48:13] Moved right to (33, 40)
+[2025-10-12 09:48:13] Moved left to (32, 40)
+[2025-10-12 09:48:13] Moved down to (32, 41)
+[2025-10-12 09:48:13] Moved left to (31, 41)
+[2025-10-12 09:48:13] Moved down to (31, 42)
+[2025-10-12 09:48:14] Moved right to (32, 42)
+[2025-10-12 09:48:14] Bumped into wall at (32, 42) trying to go right
+[2025-10-12 09:48:14] Bumped into wall at (32, 42) trying to go right
+[2025-10-12 09:48:14] Moved up to (32, 41)
+[2025-10-12 09:48:14] Bumped into wall at (32, 41) trying to go right
+[2025-10-12 09:48:14] Moved down to (32, 42)
+[2025-10-12 09:48:14] Bumped into wall at (32, 42) trying to go right
+[2025-10-12 09:48:14] Moved down to (32, 43)
+[2025-10-12 09:48:14] Moved right to (33, 43)
+[2025-10-12 09:48:14] Bumped into wall at (33, 43) trying to go up
+[2025-10-12 09:48:14] Moved right to (34, 43)
+[2025-10-12 09:48:14] Moved up to (34, 42)
+[2025-10-12 09:48:14] Moved right to (35, 42)
+[2025-10-12 09:48:14] Moved right to (36, 42)
+[2025-10-12 09:48:14] Moved down to (36, 43)
+[2025-10-12 09:48:14] Moved down to (36, 44)
+[2025-10-12 09:48:14] Moved up to (36, 43)
+[2025-10-12 09:48:14] Moved up to (36, 42)
+[2025-10-12 09:48:14] Moved down to (36, 43)
+[2025-10-12 09:48:14] Moved right to (37, 43)
+[2025-10-12 09:48:15] Moved down to (37, 44)
+[2025-10-12 09:48:15] Moved right to (38, 44)
+[2025-10-12 09:48:15] Failed to reach goal. Path: [(38, 29), (38, 30), (39, 30), (39, 31), (39, 32), (40, 32), (40, 33), (39, 33), (39, 34), (40, 34), (41, 34), (42, 34), (41, 34), (40, 34), (39, 34), (38, 34), (38, 35), (39, 35), (38, 35), (37, 35), (37, 36), (37, 37), (36, 37), (37, 37), (37, 38), (37, 39), (36, 39), (37, 39), (37, 40), (37, 39), (38, 39), (38, 40), (39, 40), (39, 40), (39, 40), (39, 40), (38, 40), (39, 40), (39, 40), (38, 40), (39, 40), (39, 39), (39, 40), (38, 40), (37, 40), (38, 40), (37, 40), (36, 40), (36, 39), (35, 39), (35, 40), (34, 40), (34, 39), (33, 39), (33, 40), (33, 40), (33, 39), (33, 40), (33, 39), (33, 40), (33, 39), (33, 40), (33, 40), (32, 40), (32, 39), (32, 40), (31, 40), (30, 40), (30, 39), (31, 39), (32, 39), (32, 40), (32, 39), (32, 40), (33, 40), (32, 40), (32, 41), (31, 41), (31, 42), (32, 42), (32, 42), (32, 42), (32, 41), (32, 41), (32, 42), (32, 42), (32, 43), (33, 43), (33, 43), (34, 43), (34, 42), (35, 42), (36, 42), (36, 43), (36, 44), (36, 43), (36, 42), (36, 43), (37, 43), (37, 44), (38, 44)]
+[2025-10-12 09:48:16] Starting test run from (18, 8)
+[2025-10-12 09:48:16] Moved right to (19, 8)
+[2025-10-12 09:48:16] Moved left to (18, 8)
+[2025-10-12 09:48:16] Moved right to (19, 8)
+[2025-10-12 09:48:16] Moved left to (18, 8)
+[2025-10-12 09:48:16] Moved right to (19, 8)
+[2025-10-12 09:48:16] Moved left to (18, 8)
+[2025-10-12 09:48:16] Moved right to (19, 8)
+[2025-10-12 09:48:16] Moved left to (18, 8)
+[2025-10-12 09:48:16] Moved right to (19, 8)
+[2025-10-12 09:48:16] Moved left to (18, 8)
+[2025-10-12 09:48:16] Moved right to (19, 8)
+[2025-10-12 09:48:16] Moved left to (18, 8)
+[2025-10-12 09:48:16] Moved right to (19, 8)
+[2025-10-12 09:48:16] Moved left to (18, 8)
+[2025-10-12 09:48:16] Moved right to (19, 8)
+[2025-10-12 09:48:16] Moved left to (18, 8)
+[2025-10-12 09:48:16] Moved right to (19, 8)
+[2025-10-12 09:48:17] Moved left to (18, 8)
+[2025-10-12 09:48:17] Moved right to (19, 8)
+[2025-10-12 09:48:17] Moved left to (18, 8)
+[2025-10-12 09:48:17] Moved right to (19, 8)
+[2025-10-12 09:48:17] Moved left to (18, 8)
+[2025-10-12 09:48:17] Moved right to (19, 8)
+[2025-10-12 09:48:17] Moved left to (18, 8)
+[2025-10-12 09:48:17] Moved right to (19, 8)
+[2025-10-12 09:48:17] Moved left to (18, 8)
+[2025-10-12 09:48:17] Moved right to (19, 8)
+[2025-10-12 09:48:17] Moved left to (18, 8)
+[2025-10-12 09:48:17] Moved right to (19, 8)
+[2025-10-12 09:48:17] Moved left to (18, 8)
+[2025-10-12 09:48:17] Moved right to (19, 8)
+[2025-10-12 09:48:17] Moved left to (18, 8)
+[2025-10-12 09:48:17] Moved right to (19, 8)
+[2025-10-12 09:48:17] Moved left to (18, 8)
+[2025-10-12 09:48:17] Moved right to (19, 8)
+[2025-10-12 09:48:17] Moved left to (18, 8)
+[2025-10-12 09:48:17] Moved right to (19, 8)
+[2025-10-12 09:48:18] Moved left to (18, 8)
+[2025-10-12 09:48:18] Moved right to (19, 8)
+[2025-10-12 09:48:18] Moved left to (18, 8)
+[2025-10-12 09:48:18] Moved right to (19, 8)
+[2025-10-12 09:48:18] Moved left to (18, 8)
+[2025-10-12 09:48:18] Moved right to (19, 8)
+[2025-10-12 09:48:18] Moved left to (18, 8)
+[2025-10-12 09:48:18] Moved right to (19, 8)
+[2025-10-12 09:48:18] Moved left to (18, 8)
+[2025-10-12 09:48:18] Moved right to (19, 8)
+[2025-10-12 09:48:18] Moved left to (18, 8)
+[2025-10-12 09:48:18] Moved right to (19, 8)
+[2025-10-12 09:48:18] Moved left to (18, 8)
+[2025-10-12 09:48:18] Moved right to (19, 8)
+[2025-10-12 09:48:18] Moved left to (18, 8)
+[2025-10-12 09:48:18] Moved right to (19, 8)
+[2025-10-12 09:48:18] Moved left to (18, 8)
+[2025-10-12 09:48:18] Moved right to (19, 8)
+[2025-10-12 09:48:18] Moved left to (18, 8)
+[2025-10-12 09:48:19] Moved right to (19, 8)
+[2025-10-12 09:48:19] Moved left to (18, 8)
+[2025-10-12 09:48:19] Moved right to (19, 8)
+[2025-10-12 09:48:19] Moved left to (18, 8)
+[2025-10-12 09:48:19] Autonomous loop ended by user.
